@@ -1,0 +1,778 @@
+{
+ "norah-jones": {
+  "x": -2071,
+  "y": 464
+ },
+ "laufey": {
+  "x": -1494,
+  "y": 925
+ },
+ "getz-gilberto": {
+  "x": -2728,
+  "y": 679
+ },
+ "bruno-major": {
+  "x": -1494,
+  "y": 1285
+ },
+ "olivia-dean": {
+  "x": -2421,
+  "y": 1509
+ },
+ "gretchen-parlato": {
+  "x": -3209,
+  "y": 1019
+ },
+ "chet-baker": {
+  "x": -3209,
+  "y": 1199
+ },
+ "astrud-gilberto": {
+  "x": -2021,
+  "y": 679
+ },
+ "tom-jobim": {
+  "x": -2352,
+  "y": 1675
+ },
+ "melody-gardot": {
+  "x": -2625,
+  "y": 519
+ },
+ "stacey-kent": {
+  "x": -1514,
+  "y": 1105
+ },
+ "samara-joy": {
+  "x": -2664,
+  "y": 1509
+ },
+ "diana-krall": {
+  "x": -2362,
+  "y": 319
+ },
+ "madeleine-peyroux": {
+  "x": -2130,
+  "y": 1509
+ },
+ "nujabes": {
+  "x": -2077,
+  "y": 2190
+ },
+ "khruangbin": {
+  "x": -2482,
+  "y": 2298
+ },
+ "uyama-hiroto": {
+  "x": -1456,
+  "y": 2763
+ },
+ "hermanos-gutierrez": {
+  "x": -2529,
+  "y": 3359
+ },
+ "badbadnotgood": {
+  "x": -3170,
+  "y": 2817
+ },
+ "tom-misch": {
+  "x": -1476,
+  "y": 2943
+ },
+ "vulfpeck": {
+  "x": -2339,
+  "y": 1972
+ },
+ "cory-wong": {
+  "x": -2185,
+  "y": 3355
+ },
+ "mildlife": {
+  "x": -3170,
+  "y": 2637
+ },
+ "glass-beams": {
+  "x": -1476,
+  "y": 2583
+ },
+ "el-michels-affair": {
+  "x": -2454,
+  "y": 3527
+ },
+ "surprise-chef": {
+  "x": -2380,
+  "y": 2147
+ },
+ "budos-band": {
+  "x": -1476,
+  "y": 3123
+ },
+ "kiefer": {
+  "x": -3170,
+  "y": 2997
+ },
+ "lamp": {
+  "x": 1557,
+  "y": 861
+ },
+ "tatsuro-yamashita": {
+  "x": 2380,
+  "y": 542
+ },
+ "cero": {
+  "x": 3147,
+  "y": 940
+ },
+ "ichiko-aoba": {
+  "x": 2060,
+  "y": 1372
+ },
+ "cornelius": {
+  "x": 2604,
+  "y": 1372
+ },
+ "mariya-takeuchi": {
+  "x": 2490,
+  "y": 1525
+ },
+ "taeko-ohnuki": {
+  "x": 1346,
+  "y": 890
+ },
+ "haruomi-hosono": {
+  "x": 3147,
+  "y": 760
+ },
+ "anri": {
+  "x": 2264,
+  "y": 1372
+ },
+ "miki-matsubara": {
+  "x": 2072,
+  "y": 542
+ },
+ "ymo": {
+  "x": 3147,
+  "y": 1120
+ },
+ "fishmans": {
+  "x": 1557,
+  "y": 1041
+ },
+ "suchmos": {
+  "x": 2642,
+  "y": 542
+ },
+ "gen-hoshino": {
+  "x": 2352,
+  "y": 1676
+ },
+ "leon-bridges": {
+  "x": -790,
+  "y": 2618
+ },
+ "anderson-paak": {
+  "x": -133,
+  "y": 1973
+ },
+ "cleo-sol": {
+  "x": 801,
+  "y": 2675
+ },
+ "lianne-la-havas": {
+  "x": 362,
+  "y": 3136
+ },
+ "michael-kiwanuka": {
+  "x": -156,
+  "y": 3136
+ },
+ "bill-withers": {
+  "x": -790,
+  "y": 2799
+ },
+ "curtis-mayfield": {
+  "x": 299,
+  "y": 2306
+ },
+ "al-green": {
+  "x": -106,
+  "y": 3348
+ },
+ "marvin-gaye": {
+  "x": -264,
+  "y": 2306
+ },
+ "amy-winehouse": {
+  "x": 1044,
+  "y": 2721
+ },
+ "charles-bradley": {
+  "x": -464,
+  "y": 3136
+ },
+ "durand-jones": {
+  "x": 6,
+  "y": 2126
+ },
+ "black-pumas": {
+  "x": 131,
+  "y": 3314
+ },
+ "thee-sacred-souls": {
+  "x": -1084,
+  "y": 2648
+ },
+ "90s-pop": {
+  "x": 3576,
+  "y": 1560
+ },
+ "limperatrice": {
+  "x": 4592,
+  "y": 587
+ },
+ "parcels": {
+  "x": 3664,
+  "y": 947
+ },
+ "phoenix": {
+  "x": 5485,
+  "y": 1078
+ },
+ "air": {
+  "x": 4842,
+  "y": 1594
+ },
+ "polo-pan": {
+  "x": 3684,
+  "y": 1307
+ },
+ "daft-punk": {
+  "x": 4842,
+  "y": 587
+ },
+ "breakbot": {
+  "x": 4662,
+  "y": 1594
+ },
+ "lewis-ofman": {
+  "x": 3684,
+  "y": 767
+ },
+ "sebastien-tellier": {
+  "x": 5485,
+  "y": 898
+ },
+ "la-femme": {
+  "x": 4452,
+  "y": 1594
+ },
+ "justice": {
+  "x": 4355,
+  "y": 587
+ },
+ "christine-queens": {
+  "x": 5485,
+  "y": 1258
+ },
+ "kavinsky": {
+  "x": 3684,
+  "y": 1127
+ },
+ "indie": {
+  "x": 1414,
+  "y": 2170
+ },
+ "men-i-trust": {
+  "x": 1522,
+  "y": 2562
+ },
+ "clairo": {
+  "x": 2255,
+  "y": 2106
+ },
+ "beabadoobee": {
+  "x": 3217,
+  "y": 2508
+ },
+ "faye-webster": {
+  "x": 2598,
+  "y": 2936
+ },
+ "mac-demarco": {
+  "x": 2132,
+  "y": 2936
+ },
+ "beach-house": {
+  "x": 2471,
+  "y": 2106
+ },
+ "alvvays": {
+  "x": 2508,
+  "y": 3102
+ },
+ "japanese-breakfast": {
+  "x": 1522,
+  "y": 2382
+ },
+ "mitski": {
+  "x": 3217,
+  "y": 2328
+ },
+ "cigarettes-after-sex": {
+  "x": 2226,
+  "y": 3089
+ },
+ "boy-pablo": {
+  "x": 2051,
+  "y": 2106
+ },
+ "rex-orange-county": {
+  "x": 3217,
+  "y": 2688
+ },
+ "mazzy-star": {
+  "x": 1522,
+  "y": 2742
+ },
+ "cocteau-twins": {
+  "x": 2734,
+  "y": 2106
+ },
+ "caetano-veloso": {
+  "x": -5196,
+  "y": 1211
+ },
+ "gilberto-gil": {
+  "x": -4066,
+  "y": 773
+ },
+ "jorge-ben-jor": {
+  "x": -4398,
+  "y": 1830
+ },
+ "marcos-valle": {
+  "x": -4602,
+  "y": 773
+ },
+ "tim-maia": {
+  "x": -3586,
+  "y": 1301
+ },
+ "gal-costa": {
+  "x": -5176,
+  "y": 1571
+ },
+ "os-mutantes": {
+  "x": -4322,
+  "y": 773
+ },
+ "elis-regina": {
+  "x": -4136,
+  "y": 1830
+ },
+ "milton-nascimento": {
+  "x": -5176,
+  "y": 1031
+ },
+ "azymuth": {
+  "x": -3586,
+  "y": 1121
+ },
+ "ceu": {
+  "x": -4609,
+  "y": 1830
+ },
+ "seu-jorge": {
+  "x": -4554,
+  "y": 595
+ },
+ "bebel-gilberto": {
+  "x": -3586,
+  "y": 1481
+ },
+ "arthur-verocai": {
+  "x": -5176,
+  "y": 1391
+ },
+ "kamasi-washington": {
+  "x": -3931,
+  "y": 3552
+ },
+ "alice-coltrane": {
+  "x": -5124,
+  "y": 2835
+ },
+ "pharoah-sanders": {
+  "x": -3534,
+  "y": 2655
+ },
+ "yussef-dayes": {
+  "x": -4510,
+  "y": 3363
+ },
+ "nubya-garcia": {
+  "x": -4458,
+  "y": 2306
+ },
+ "ezra-collective": {
+  "x": -3534,
+  "y": 3015
+ },
+ "alfa-mist": {
+  "x": -5124,
+  "y": 3015
+ },
+ "makaya-mccraven": {
+  "x": -4136,
+  "y": 2306
+ },
+ "robert-glasper": {
+  "x": -4238,
+  "y": 3542
+ },
+ "esperanza-spalding": {
+  "x": -5124,
+  "y": 2655
+ },
+ "gogo-penguin": {
+  "x": -3534,
+  "y": 2835
+ },
+ "snarky-puppy": {
+  "x": -4772,
+  "y": 3363
+ },
+ "herbie-hancock": {
+  "x": -4434,
+  "y": 2127
+ },
+ "butcher-brown": {
+  "x": -3912,
+  "y": 3363
+ },
+ "fela-kuti": {
+  "x": -3244,
+  "y": 4021
+ },
+ "ebo-taylor": {
+  "x": -2029,
+  "y": 4550
+ },
+ "mulatu-astatke": {
+  "x": -3829,
+  "y": 4820
+ },
+ "ali-farka-toure": {
+  "x": -2861,
+  "y": 4021
+ },
+ "tinariwen": {
+  "x": -2781,
+  "y": 5078
+ },
+ "bombino": {
+  "x": -3829,
+  "y": 4460
+ },
+ "altin-gun": {
+  "x": -2029,
+  "y": 4370
+ },
+ "mdou-moctar": {
+  "x": -3098,
+  "y": 5078
+ },
+ "orchestra-baobab": {
+  "x": -3178,
+  "y": 3850
+ },
+ "tony-allen": {
+  "x": -2029,
+  "y": 4730
+ },
+ "antibalas": {
+  "x": -3829,
+  "y": 4640
+ },
+ "william-onyeabor": {
+  "x": -2554,
+  "y": 4021
+ },
+ "songhoy-blues": {
+  "x": -2829,
+  "y": 5256
+ },
+ "kokoroko": {
+  "x": -3829,
+  "y": 4280
+ },
+ "tribe-called-quest": {
+  "x": -816,
+  "y": 4881
+ },
+ "j-dilla": {
+  "x": -1736,
+  "y": 4353
+ },
+ "madlib": {
+  "x": -146,
+  "y": 4173
+ },
+ "mf-doom": {
+  "x": -1101,
+  "y": 4881
+ },
+ "digable-planets": {
+  "x": -1082,
+  "y": 3824
+ },
+ "de-la-soul": {
+  "x": -146,
+  "y": 4533
+ },
+ "common": {
+  "x": -1736,
+  "y": 4533
+ },
+ "pharcyde": {
+  "x": -800,
+  "y": 3824
+ },
+ "mos-def": {
+  "x": -906,
+  "y": 5037
+ },
+ "mndsgn": {
+  "x": -1736,
+  "y": 4173
+ },
+ "dj-okawari": {
+  "x": -146,
+  "y": 4353
+ },
+ "dangelo": {
+  "x": 1095,
+  "y": 4702
+ },
+ "erykah-badu": {
+  "x": 180,
+  "y": 4173
+ },
+ "jill-scott": {
+  "x": 1771,
+  "y": 3993
+ },
+ "lauryn-hill": {
+  "x": 865,
+  "y": 4702
+ },
+ "daniel-caesar": {
+  "x": 737,
+  "y": 3645
+ },
+ "her": {
+  "x": 1771,
+  "y": 4353
+ },
+ "jordan-rakei": {
+  "x": 180,
+  "y": 4353
+ },
+ "hiatus-kaiyote": {
+  "x": 1216,
+  "y": 3645
+ },
+ "moonchild": {
+  "x": 1003,
+  "y": 4856
+ },
+ "snoh-aalegra": {
+  "x": 180,
+  "y": 3993
+ },
+ "giveon": {
+  "x": 1771,
+  "y": 4173
+ },
+ "steve-lacy": {
+  "x": 622,
+  "y": 4702
+ },
+ "solange": {
+  "x": 973,
+  "y": 3645
+ },
+ "masego": {
+  "x": 1293,
+  "y": 4702
+ },
+ "brian-eno": {
+  "x": 976,
+  "y": 1056
+ },
+ "nils-frahm": {
+  "x": -407,
+  "y": 1495
+ },
+ "olafur-arnalds": {
+  "x": -82,
+  "y": 437
+ },
+ "max-richter": {
+  "x": 137,
+  "y": 1495
+ },
+ "ryuichi-sakamoto": {
+  "x": -1136,
+  "y": 966
+ },
+ "hiroshi-yoshimura": {
+  "x": 976,
+  "y": 696
+ },
+ "midori-takada": {
+  "x": -151,
+  "y": 1495
+ },
+ "joep-beving": {
+  "x": -350,
+  "y": 437
+ },
+ "hania-rani": {
+  "x": 956,
+  "y": 1236
+ },
+ "harold-budd": {
+  "x": -1136,
+  "y": 1146
+ },
+ "kiasmos": {
+  "x": 161,
+  "y": 437
+ },
+ "grouper": {
+  "x": 81,
+  "y": 1671
+ },
+ "ludovico-einaudi": {
+  "x": -1136,
+  "y": 786
+ },
+ "satoshi-ashikawa": {
+  "x": 956,
+  "y": 876
+ },
+ "bonobo": {
+  "x": 4267,
+  "y": 2976
+ },
+ "tycho": {
+  "x": 4168,
+  "y": 1919
+ },
+ "four-tet": {
+  "x": 5164,
+  "y": 2628
+ },
+ "caribou": {
+  "x": 3574,
+  "y": 2628
+ },
+ "floating-points": {
+  "x": 4591,
+  "y": 1919
+ },
+ "washed-out": {
+  "x": 4478,
+  "y": 2976
+ },
+ "toro-y-moi": {
+  "x": 3574,
+  "y": 2268
+ },
+ "kaytranada": {
+  "x": 5164,
+  "y": 2448
+ },
+ "thievery-corporation": {
+  "x": 3992,
+  "y": 2976
+ },
+ "zero-7": {
+  "x": 4348,
+  "y": 1919
+ },
+ "massive-attack": {
+  "x": 4740,
+  "y": 2976
+ },
+ "portishead": {
+  "x": 3574,
+  "y": 2448
+ },
+ "royksopp": {
+  "x": 5164,
+  "y": 2268
+ },
+ "nightmares-on-wax": {
+  "x": 4369,
+  "y": 3127
+ },
+ "nick-drake": {
+  "x": 2691,
+  "y": 3604
+ },
+ "joni-mitchell": {
+  "x": 3693,
+  "y": 4133
+ },
+ "bon-iver": {
+  "x": 2103,
+  "y": 4403
+ },
+ "sufjan-stevens": {
+  "x": 2973,
+  "y": 3604
+ },
+ "iron-and-wine": {
+  "x": 3074,
+  "y": 4661
+ },
+ "jose-gonzalez": {
+  "x": 2103,
+  "y": 4043
+ },
+ "adrianne-lenker": {
+  "x": 3693,
+  "y": 3953
+ },
+ "phoebe-bridgers": {
+  "x": 2699,
+  "y": 4661
+ },
+ "fleet-foxes": {
+  "x": 2703,
+  "y": 3424
+ },
+ "big-thief": {
+  "x": 3693,
+  "y": 4313
+ },
+ "vashti-bunyan": {
+  "x": 2103,
+  "y": 4223
+ },
+ "feist": {
+  "x": 3203,
+  "y": 3604
+ },
+ "simon-garfunkel": {
+  "x": 3021,
+  "y": 4835
+ },
+ "elliott-smith": {
+  "x": 2103,
+  "y": 3863
+ }
+}

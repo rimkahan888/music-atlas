@@ -1,0 +1,1311 @@
+{
+  "norah-jones": {
+    "src": "portraits/norah-jones.jpg",
+    "credit": "PhilipRomanoPhoto",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:NorahJones-byPhilipRomano3.jpg",
+    "page": "https://en.wikipedia.org/wiki/Norah_Jones"
+  },
+  "laufey": {
+    "src": "portraits/laufey.jpg",
+    "credit": "Tomzorz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Laufey_performing_at_Wiener_Stadthalle_in_Vienna,_Austria_on_February_26th_2026_-_29.jpg",
+    "page": "https://en.wikipedia.org/wiki/Laufey_(singer)"
+  },
+  "olivia-dean": {
+    "src": "portraits/olivia-dean.jpg",
+    "credit": "Raph_PH",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Olivia_Dean_-_Sabrina_Carpenter_at_BST_Hyde_Park_-_20250706_-_115_(cropped)_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Olivia_Dean"
+  },
+  "gretchen-parlato": {
+    "src": "portraits/gretchen-parlato.jpg",
+    "credit": "Jalylah Burrell Brooklyn, NY",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gretchen_Parlato.jpg",
+    "page": "https://en.wikipedia.org/wiki/Gretchen_Parlato"
+  },
+  "khruangbin": {
+    "src": "portraits/khruangbin.jpg",
+    "credit": "Alexander Kellner",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Khruangbin_am_Haldern_Pop_Festival_2019_-_09_-_Foto_Alexander_Kellner.jpg",
+    "page": "https://en.wikipedia.org/wiki/Khruangbin"
+  },
+  "hermanos-gutierrez": {
+    "src": "portraits/hermanos-gutierrez.jpg",
+    "credit": "Adem",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hermanos_Guti%C3%A9rrez_at_Istanbul_Jazz_Festival_20250702_09.jpg",
+    "page": "https://en.wikipedia.org/wiki/Hermanos_Guti%C3%A9rrez"
+  },
+  "badbadnotgood": {
+    "src": "portraits/badbadnotgood.jpg",
+    "credit": "© Martin Schumann / Wikipedia.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BadBadNotGood20172.jpg",
+    "page": "https://en.wikipedia.org/wiki/BadBadNotGood"
+  },
+  "tom-misch": {
+    "src": "portraits/tom-misch.jpg",
+    "credit": "Justin Higuchi",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tom_Misch,_The_Novo,_April_2018_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Tom_Misch"
+  },
+  "lamp": {
+    "src": "portraits/lamp.jpg",
+    "credit": "Silentprince17",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lamp_performing_at_the_McMenamin%E2%80%99s_Crystal_Ballroom_in_October_2024.jpg",
+    "page": "https://en.wikipedia.org/wiki/Lamp_(band)"
+  },
+  "tatsuro-yamashita": {
+    "src": "portraits/tatsuro-yamashita.jpg",
+    "credit": "Kamasami Kong",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tatsuro_Yamashita,_2005_(forward_crop).jpg",
+    "page": "https://en.wikipedia.org/wiki/Tatsuro_Yamashita"
+  },
+  "ichiko-aoba": {
+    "src": "portraits/ichiko-aoba.jpg",
+    "credit": "Raph_PH",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:WeyesBloodHamSmth131123_(1_of_38)_(53331891033)_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Ichiko_Aoba"
+  },
+  "cornelius": {
+    "src": "portraits/cornelius.jpg",
+    "credit": "Joi Ito from Inbamura, Japan",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Keigo_Oyamada_and_Ryuichi_Sakamoto_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Cornelius_(musician)"
+  },
+  "leon-bridges": {
+    "src": "portraits/leon-bridges.jpg",
+    "credit": "erintheredmc",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Leon_Bridges_-_First_Avenue_-_Gold-Diggers_Sound_-_10-02-2021_-_109_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Leon_Bridges"
+  },
+  "anderson-paak": {
+    "src": "portraits/anderson-paak.jpg",
+    "credit": "John Sears",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%27K-Pops!%27_director_Anderson_.Paak_at_the_2024_Toronto_International_Film_Festival_5_(Cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Anderson_.Paak"
+  },
+  "lianne-la-havas": {
+    "src": "portraits/lianne-la-havas.jpg",
+    "credit": "jean-marc Bellenger",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:LianneLaHavas_June2013_2.jpg",
+    "page": "https://en.wikipedia.org/wiki/Lianne_La_Havas"
+  },
+  "michael-kiwanuka": {
+    "src": "portraits/michael-kiwanuka.jpg",
+    "credit": "Raph_PH",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Glasto24_2806_300624_(47_of_382)_(53837926593)_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Michael_Kiwanuka"
+  },
+  "limperatrice": {
+    "src": "portraits/limperatrice.jpg",
+    "credit": "Selbymay",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:NDLE2025LImperatrice_4.jpg",
+    "page": "https://en.wikipedia.org/wiki/L'Imp%C3%A9ratrice"
+  },
+  "parcels": {
+    "src": "portraits/parcels.jpg",
+    "credit": "Sophie Rudolph",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Parcels_-_Kosmonaut_Festival_2017_14.jpg",
+    "page": "https://en.wikipedia.org/wiki/Parcels_(band)"
+  },
+  "phoenix": {
+    "src": "portraits/phoenix.jpg",
+    "credit": "Raph_PH",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:PhoenixBrixton161122_(54_of_76)_(52504827627).jpg",
+    "page": "https://en.wikipedia.org/wiki/Phoenix_(French_band)"
+  },
+  "air": {
+    "src": "portraits/air.jpg",
+    "credit": "Wonker",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Air_(band)_playing_in_2010.jpg",
+    "page": "https://en.wikipedia.org/wiki/Air_(French_band)"
+  },
+  "men-i-trust": {
+    "src": "portraits/men-i-trust.jpg",
+    "credit": "Justin Higuchi",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Men_I_Trust_@_The_Belasco_10_16_2021_(51784136254).jpg",
+    "page": "https://en.wikipedia.org/wiki/Men_I_Trust"
+  },
+  "clairo": {
+    "src": "portraits/clairo.jpg",
+    "credit": "Raph_PH",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Clairo_-_Sabrina_Carpenter_at_BST_Hyde_Park_-_20250706_-_100_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Clairo"
+  },
+  "beabadoobee": {
+    "src": "portraits/beabadoobee.jpg",
+    "credit": "Raph_PH",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MitskiAPE180824_(15_of_116)_(53940847601)_(cropped_2).jpg",
+    "page": "https://en.wikipedia.org/wiki/Beabadoobee"
+  },
+  "faye-webster": {
+    "src": "portraits/faye-webster.jpg",
+    "credit": "Sanchez Productions",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Faye_Webster_by_Sanchez_Productions.jpg",
+    "page": "https://en.wikipedia.org/wiki/Faye_Webster"
+  },
+  "mac-demarco": {
+    "src": "portraits/mac-demarco.jpg",
+    "credit": "Raph_PH",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mac_Demarco_Brooklyn311219-37_(49411216567)_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Mac_DeMarco"
+  },
+  "astrud-gilberto": {
+    "src": "portraits/astrud-gilberto.jpg",
+    "credit": "Kroon, Ron / Anefo",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Astrud_Gilberto_1966_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Astrud_Gilberto"
+  },
+  "tom-jobim": {
+    "src": "portraits/tom-jobim.jpg",
+    "credit": "UnknownUnknown ; Restoration by User:PerfectSoundWhatever",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Ant%C3%B4nio_Carlos_Jobim_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Ant%C3%B4nio_Carlos_Jobim"
+  },
+  "melody-gardot": {
+    "src": "portraits/melody-gardot.jpg",
+    "credit": "RI-jim",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Melody_Gardot_at_Newport_2008.jpg",
+    "page": "https://en.wikipedia.org/wiki/Melody_Gardot"
+  },
+  "stacey-kent": {
+    "src": "portraits/stacey-kent.jpg",
+    "credit": "Staceykent1 at English Wikipedia",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Stacey_Kent_-_09.03.31.Mme.Le.Chevalier.jpg",
+    "page": "https://en.wikipedia.org/wiki/Stacey_Kent"
+  },
+  "samara-joy": {
+    "src": "portraits/samara-joy.jpg",
+    "credit": "Schorle",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Samara_Joy_INNt%C3%B6ne_12.jpg",
+    "page": "https://en.wikipedia.org/wiki/Samara_Joy"
+  },
+  "madeleine-peyroux": {
+    "src": "portraits/madeleine-peyroux.jpg",
+    "credit": "Ice Boy Tell",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Madeleine_Peyroux_(ZMF_2019)_crop.jpg",
+    "page": "https://en.wikipedia.org/wiki/Madeleine_Peyroux"
+  },
+  "vulfpeck": {
+    "src": "portraits/vulfpeck.jpg",
+    "credit": "Chris Hahn, https://www.flickr.com/photos/newmodernscience/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cory_Wong-with_Vulfpeck-at-crystal-ballroom-may-26-2017_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Vulfpeck"
+  },
+  "cory-wong": {
+    "src": "portraits/cory-wong.jpg",
+    "credit": "Jazzman",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cory_Wong,_Fredrikstad_(Norway),_2_April_2022_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Cory_Wong"
+  },
+  "mildlife": {
+    "src": "portraits/mildlife.jpg",
+    "credit": "Sgroey",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mildlife.jpg",
+    "page": "https://en.wikipedia.org/wiki/Mildlife"
+  },
+  "budos-band": {
+    "src": "portraits/budos-band.jpg",
+    "credit": "Dan Depew",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Budos_Band_by_Dan_Depew.png",
+    "page": "https://en.wikipedia.org/wiki/The_Budos_Band"
+  },
+  "mariya-takeuchi": {
+    "src": "portraits/mariya-takeuchi.jpg",
+    "credit": "Kamasami Kong",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Mariya_Takeuchi_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Mariya_Takeuchi"
+  },
+  "haruomi-hosono": {
+    "src": "portraits/haruomi-hosono.jpg",
+    "credit": "Dick Thomas Johnson from Tokyo, Japan",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hosono_Haruomi_from_%22No_Smoking%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2019_(49013189233).jpg",
+    "page": "https://en.wikipedia.org/wiki/Haruomi_Hosono"
+  },
+  "anri": {
+    "src": "portraits/anri.jpg",
+    "credit": "Jackelyn Elston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:AnriLA22023_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Anri"
+  },
+  "ymo": {
+    "src": "portraits/ymo.jpg",
+    "credit": "Photograph by Kenji Miura. Distributed by A&amp;M Records",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Yellow_Magic_Orchestra_YMO_(1981_Press_Photo).jpg",
+    "page": "https://en.wikipedia.org/wiki/Yellow_Magic_Orchestra"
+  },
+  "bill-withers": {
+    "src": "portraits/bill-withers.jpg",
+    "credit": "Columbia Records",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Bill_Withers_1976.JPG",
+    "page": "https://en.wikipedia.org/wiki/Bill_Withers"
+  },
+  "curtis-mayfield": {
+    "src": "portraits/curtis-mayfield.jpg",
+    "credit": "AVRO",
+    "license": "CC BY-SA 3.0 nl",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Curtis_Mayfield.png",
+    "page": "https://en.wikipedia.org/wiki/Curtis_Mayfield"
+  },
+  "al-green": {
+    "src": "portraits/al-green.jpg",
+    "credit": "Kingkongphoto &amp; www.celebrity-photos.com from Laurel Maryland, USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Al_Green_in_Washington_D.C_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Al_Green"
+  },
+  "marvin-gaye": {
+    "src": "portraits/marvin-gaye.jpg",
+    "credit": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Marvin_Gaye_in_1973.jpg",
+    "page": "https://en.wikipedia.org/wiki/Marvin_Gaye"
+  },
+  "amy-winehouse": {
+    "src": "portraits/amy-winehouse.jpg",
+    "credit": "Rama",
+    "license": "CC BY-SA 2.0 fr",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Amy_Winehouse_f4962007_crop.jpg",
+    "page": "https://en.wikipedia.org/wiki/Amy_Winehouse"
+  },
+  "charles-bradley": {
+    "src": "portraits/charles-bradley.jpg",
+    "credit": "Manfred Werner - Tsui",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Charles_Bradley_-_The_Menahan_Street_Band_(Jazz_Fest_Wien_2011)_27.jpg",
+    "page": "https://en.wikipedia.org/wiki/Charles_Bradley_(singer)"
+  },
+  "durand-jones": {
+    "src": "portraits/durand-jones.jpg",
+    "credit": "Martin Schumann",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Durand_Jones_%26_the_Indications_am_Haldern_Pop_Festival_2019-01_-_Foto_Martin_Schumann.jpg",
+    "page": "https://en.wikipedia.org/wiki/Durand_Jones_%26_The_Indications"
+  },
+  "black-pumas": {
+    "src": "portraits/black-pumas.jpg",
+    "credit": "Levi Manchak",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_Pumas_(53973773545).jpg",
+    "page": "https://en.wikipedia.org/wiki/Black_Pumas"
+  },
+  "thee-sacred-souls": {
+    "src": "portraits/thee-sacred-souls.jpg",
+    "credit": "Vbrunophotog",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Josh_Lane_of_TheeSacredSouls_at_the_2025_Newport_Jazz_Festival.jpg",
+    "page": "https://en.wikipedia.org/wiki/Thee_Sacred_Souls"
+  },
+  "daft-punk": {
+    "src": "portraits/daft-punk.jpg",
+    "credit": "Sony Music Entertainment, additional editing by W.carter",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Daft_Punk_in_2013_2-_centered.jpg",
+    "page": "https://en.wikipedia.org/wiki/Daft_Punk"
+  },
+  "breakbot": {
+    "src": "portraits/breakbot.jpg",
+    "credit": "Irina.dakeva",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Breakbot_(cropped)_2.jpg",
+    "page": "https://en.wikipedia.org/wiki/Breakbot"
+  },
+  "lewis-ofman": {
+    "src": "portraits/lewis-ofman.jpg",
+    "credit": "ManoSolo13241324",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lewis_OfMan_2022.jpg",
+    "page": "https://en.wikipedia.org/wiki/Lewis_OfMan"
+  },
+  "sebastien-tellier": {
+    "src": "portraits/sebastien-tellier.jpg",
+    "credit": "Eddy BERTHIER from Brussels, Belgium",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Tellier_@_Dour_2012_(8582479508).jpg",
+    "page": "https://en.wikipedia.org/wiki/S%C3%A9bastien_Tellier"
+  },
+  "la-femme": {
+    "src": "portraits/la-femme.jpg",
+    "credit": "Selbymay",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:NDLE2023LaFemme_5.jpg",
+    "page": "https://en.wikipedia.org/wiki/La_Femme_(band)"
+  },
+  "justice": {
+    "src": "portraits/justice.jpg",
+    "credit": "Krists Luhaers",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:RF_2806_Justice_Krists_Luhaers-16_(35520092001)_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Justice_(band)"
+  },
+  "christine-queens": {
+    "src": "portraits/christine-queens.jpg",
+    "credit": "Selbymay",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:TorinoChristine_1.jpg",
+    "page": "https://en.wikipedia.org/wiki/Rahim_Redcar"
+  },
+  "kavinsky": {
+    "src": "portraits/kavinsky.jpg",
+    "credit": "Delrem at English Wikipedia",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Kavinsky.jpg",
+    "page": "https://en.wikipedia.org/wiki/Kavinsky"
+  },
+  "beach-house": {
+    "src": "portraits/beach-house.jpg",
+    "credit": "Tristan Loper",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Beach_House_at_House_of_Blues_San_Diego_on_July_1_2012.jpg",
+    "page": "https://en.wikipedia.org/wiki/Beach_House"
+  },
+  "alvvays": {
+    "src": "portraits/alvvays.jpg",
+    "credit": "David Lee from Redmond, WA, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alvvays_(52517795500)_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Alvvays"
+  },
+  "japanese-breakfast": {
+    "src": "portraits/japanese-breakfast.jpg",
+    "credit": "David Lee from Redmond, WA, USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Japanese_Breakfast_(41743545194).jpg",
+    "page": "https://en.wikipedia.org/wiki/Japanese_Breakfast"
+  },
+  "mitski": {
+    "src": "portraits/mitski.jpg",
+    "credit": "David Lee",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mitski_at_Day_In_Day_Out_Festival_03.jpg",
+    "page": "https://en.wikipedia.org/wiki/Mitski"
+  },
+  "cigarettes-after-sex": {
+    "src": "portraits/cigarettes-after-sex.jpg",
+    "credit": "Krists Luhaers",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:POS17_@Kristsll-197_(35166607974).jpg",
+    "page": "https://en.wikipedia.org/wiki/Cigarettes_After_Sex"
+  },
+  "rex-orange-county": {
+    "src": "portraits/rex-orange-county.jpg",
+    "credit": "SkyGuy711",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rex_Orange_County_-_Photo_by_Skyler_Pradhan_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Rex_Orange_County"
+  },
+  "mazzy-star": {
+    "src": "portraits/mazzy-star.jpg",
+    "credit": "Paul Hudson from United Kingdom",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mazzy_Star.jpg",
+    "page": "https://en.wikipedia.org/wiki/Mazzy_Star"
+  },
+  "cocteau-twins": {
+    "src": "portraits/cocteau-twins.jpg",
+    "credit": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cocteau_Twins,_The_Moon_and_the_Melodies_1986_(cropped)_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Cocteau_Twins"
+  },
+  "caetano-veloso": {
+    "src": "portraits/caetano-veloso.jpg",
+    "credit": "Secretaría de Cultura Ciudad de México from México",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Caetano_Veloso_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Caetano_Veloso"
+  },
+  "gilberto-gil": {
+    "src": "portraits/gilberto-gil.jpg",
+    "credit": "Ricardo Stuckert / PR",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:22.05.2026_-_Gilberto_Gil_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Gilberto_Gil"
+  },
+  "jorge-ben-jor": {
+    "src": "portraits/jorge-ben-jor.jpg",
+    "credit": "Foto Carlos",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Jorge_Ben,_1972.jpg",
+    "page": "https://en.wikipedia.org/wiki/Jorge_Ben"
+  },
+  "tim-maia": {
+    "src": "portraits/tim-maia.jpg",
+    "credit": "SONIA D'ALMEIDA",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:TIM_MAIA_SONIA_D%27ALMEIDA_1987.jpg",
+    "page": "https://en.wikipedia.org/wiki/Tim_Maia"
+  },
+  "gal-costa": {
+    "src": "portraits/gal-costa.jpg",
+    "credit": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Gal_Costa_e_Andr%C3%A9_Midani_(D%C3%A9cada_de_1970)_(cropped_2).jpg",
+    "page": "https://en.wikipedia.org/wiki/Gal_Costa"
+  },
+  "os-mutantes": {
+    "src": "portraits/os-mutantes.jpg",
+    "credit": "UnknownUnknown",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Os_Mutantes.jpg",
+    "page": "https://en.wikipedia.org/wiki/Os_Mutantes"
+  },
+  "elis-regina": {
+    "src": "portraits/elis-regina.jpg",
+    "credit": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Elis_Regina_1965.jpg",
+    "page": "https://en.wikipedia.org/wiki/Elis_Regina"
+  },
+  "azymuth": {
+    "src": "portraits/azymuth.jpg",
+    "credit": "Radio Boise KRBX",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Azymuth_-_2019_interview_screenshot.png",
+    "page": "https://en.wikipedia.org/wiki/Azymuth"
+  },
+  "seu-jorge": {
+    "src": "portraits/seu-jorge.jpg",
+    "credit": "José Goulão from Lisbon, Portugal",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Seu_Jorge.jpg",
+    "page": "https://en.wikipedia.org/wiki/Seu_Jorge"
+  },
+  "bebel-gilberto": {
+    "src": "portraits/bebel-gilberto.jpg",
+    "credit": "Gergely Csatari",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bebel_Gilberto_Budapest.jpg",
+    "page": "https://en.wikipedia.org/wiki/Bebel_Gilberto"
+  },
+  "alice-coltrane": {
+    "src": "portraits/alice-coltrane.jpg",
+    "credit": "Unknown photographer",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Alice_Coltrane_1972.jpg",
+    "page": "https://en.wikipedia.org/wiki/Alice_Coltrane"
+  },
+  "alfa-mist": {
+    "src": "portraits/alfa-mist.jpg",
+    "credit": "Dirk Neven",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Alfa_Mist,_Maassilo_Rotterdam_20_november_2022_-_Alfa_Mist_(52514291025).jpg",
+    "page": "https://en.wikipedia.org/wiki/Alfa_Mist"
+  },
+  "makaya-mccraven": {
+    "src": "portraits/makaya-mccraven.jpg",
+    "credit": "Manfred Werner (Tsui)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bobby_Broom_Trio_-_INNt%C3%B6ne_Jazzfestival_2013_Makaye_McCraven.jpg",
+    "page": "https://en.wikipedia.org/wiki/Makaya_McCraven"
+  },
+  "robert-glasper": {
+    "src": "portraits/robert-glasper.jpg",
+    "credit": "SSPoffice",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:RG_Trio_3.jpg",
+    "page": "https://en.wikipedia.org/wiki/Robert_Glasper"
+  },
+  "esperanza-spalding": {
+    "src": "portraits/esperanza-spalding.jpg",
+    "credit": "Løken",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Esperanza_Spalding_2026.jpg",
+    "page": "https://en.wikipedia.org/wiki/Esperanza_Spalding"
+  },
+  "gogo-penguin": {
+    "src": "portraits/gogo-penguin.jpg",
+    "credit": "Robert Wetzlmayr",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:GoGo_Penguin_Wien_2018-11-01.jpg",
+    "page": "https://en.wikipedia.org/wiki/GoGo_Penguin"
+  },
+  "herbie-hancock": {
+    "src": "portraits/herbie-hancock.jpg",
+    "credit": "Library of Congress Life",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Herbie_Hancock_2023.jpg",
+    "page": "https://en.wikipedia.org/wiki/Herbie_Hancock"
+  },
+  "fela-kuti": {
+    "src": "portraits/fela-kuti.jpg",
+    "credit": "Distributed by Celluloid Records",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Fela_Kuti_circa_1986.jpg",
+    "page": "https://en.wikipedia.org/wiki/Fela_Kuti"
+  },
+  "ebo-taylor": {
+    "src": "portraits/ebo-taylor.jpg",
+    "credit": "Sylvain lasco",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ebo_Taylor.jpg",
+    "page": "https://en.wikipedia.org/wiki/Ebo_Taylor"
+  },
+  "ali-farka-toure": {
+    "src": "portraits/ali-farka-toure.jpg",
+    "credit": "Tagles",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Ali_Farka_Toure.jpg",
+    "page": "https://en.wikipedia.org/wiki/Ali_Farka_Tour%C3%A9"
+  },
+  "tinariwen": {
+    "src": "portraits/tinariwen.jpg",
+    "credit": "UlrichAAB",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tinariwen-Bardentreffen_2010.jpg",
+    "page": "https://en.wikipedia.org/wiki/Tinariwen"
+  },
+  "bombino": {
+    "src": "portraits/bombino.jpg",
+    "credit": "Schorle",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bombino_Niederstetten_02.JPG",
+    "page": "https://en.wikipedia.org/wiki/Bombino_(musician)"
+  },
+  "altin-gun": {
+    "src": "portraits/altin-gun.jpg",
+    "credit": "Thesupermat",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Festival_des_Vieilles_Charrues_2018_-_Altin_G%C3%BCn_-_024.jpg",
+    "page": "https://en.wikipedia.org/wiki/Alt%C4%B1n_G%C3%BCn"
+  },
+  "mdou-moctar": {
+    "src": "portraits/mdou-moctar.jpg",
+    "credit": "Rafael Ojea Perez from Vigo, Galicia, España",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mdou_Moctar_(15609545012).jpg",
+    "page": "https://en.wikipedia.org/wiki/Mdou_Moctar"
+  },
+  "orchestra-baobab": {
+    "src": "portraits/orchestra-baobab.jpg",
+    "credit": "T L Miles",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Orch_baob_062608_001.jpg",
+    "page": "https://en.wikipedia.org/wiki/Orchestra_Baobab"
+  },
+  "tony-allen": {
+    "src": "portraits/tony-allen.jpg",
+    "credit": "Tore Sætre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tony_Allen_med_band_cropped_(231308).jpg",
+    "page": "https://en.wikipedia.org/wiki/Tony_Allen_(musician)"
+  },
+  "antibalas": {
+    "src": "portraits/antibalas.jpg",
+    "credit": "\"Rich Andersson\" on flickr",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Antibalas_afrobeat_orchestra.jpg",
+    "page": "https://en.wikipedia.org/wiki/Antibalas"
+  },
+  "songhoy-blues": {
+    "src": "portraits/songhoy-blues.jpg",
+    "credit": "Paul Hudson from United Kingdom",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Songhoy_Blues_at_Rough_Trade_(16627379201).jpg",
+    "page": "https://en.wikipedia.org/wiki/Songhoy_Blues"
+  },
+  "kokoroko": {
+    "src": "portraits/kokoroko.jpg",
+    "credit": "Simoncromptonreid",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kokoroko_Glastonbury_2019_West_Holts_-002.jpg",
+    "page": "https://en.wikipedia.org/wiki/Kokoroko"
+  },
+  "tribe-called-quest": {
+    "src": "portraits/tribe-called-quest.jpg",
+    "credit": "Various",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Tribe_Called_Quest_montage.png",
+    "page": "https://en.wikipedia.org/wiki/A_Tribe_Called_Quest"
+  },
+  "madlib": {
+    "src": "portraits/madlib.jpg",
+    "credit": "Ohshereddy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:4C1A9262-2_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Madlib"
+  },
+  "mf-doom": {
+    "src": "portraits/mf-doom.jpg",
+    "credit": "Possan",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MF_Doom_-_Hultsfred_2011_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/MF_Doom"
+  },
+  "digable-planets": {
+    "src": "portraits/digable-planets.jpg",
+    "credit": "Jester Jay Goldman",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:171_Digable_Planets_(5251694375).jpg",
+    "page": "https://en.wikipedia.org/wiki/Digable_Planets"
+  },
+  "de-la-soul": {
+    "src": "portraits/de-la-soul.jpg",
+    "credit": "Matti Hillig",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:De_La_Soul_by_foto_di_matti.jpg",
+    "page": "https://en.wikipedia.org/wiki/De_La_Soul"
+  },
+  "pharcyde": {
+    "src": "portraits/pharcyde.jpg",
+    "credit": "Charice L. from USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Pharcyde_at_Rock_the_Bells_2008_-5_(3179590686).jpg",
+    "page": "https://en.wikipedia.org/wiki/The_Pharcyde"
+  },
+  "mos-def": {
+    "src": "portraits/mos-def.jpg",
+    "credit": "Tuomas Vitikainen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mos_Def_-_Ilosaarirock_2012.jpg",
+    "page": "https://en.wikipedia.org/wiki/Yasiin_Bey"
+  },
+  "dangelo": {
+    "src": "portraits/dangelo.jpg",
+    "credit": "Roquai",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:D%27Angelo_Pori_Jazz_2012_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/D'Angelo"
+  },
+  "erykah-badu": {
+    "src": "portraits/erykah-badu.jpg",
+    "credit": "Danielle G. Campbell",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Erykah_Badu_at_EssenceFest_2025_-_01_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Erykah_Badu"
+  },
+  "lauryn-hill": {
+    "src": "portraits/lauryn-hill.jpg",
+    "credit": "Tore Sætre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lauryn_Hill_Kongsberg_Jazzfestival_2019_(221758)_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Lauryn_Hill"
+  },
+  "daniel-caesar": {
+    "src": "portraits/daniel-caesar.jpg",
+    "credit": "Raph_PH",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Daniel_Caesar_-_Coachella_2018.jpg",
+    "page": "https://en.wikipedia.org/wiki/Daniel_Caesar"
+  },
+  "hiatus-kaiyote": {
+    "src": "portraits/hiatus-kaiyote.jpg",
+    "credit": "villunderlondon",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hiatus_Kaiyote_2013.jpg",
+    "page": "https://en.wikipedia.org/wiki/Hiatus_Kaiyote"
+  },
+  "giveon": {
+    "src": "portraits/giveon.jpg",
+    "credit": "Janeirohy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Giveon_at_2026_Montreux_Jazz_Festival_-_Upright.png",
+    "page": "https://en.wikipedia.org/wiki/Giveon"
+  },
+  "steve-lacy": {
+    "src": "portraits/steve-lacy.jpg",
+    "credit": "C Elliott",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Steve_Lacy_@_Rialto_Theatre.jpg",
+    "page": "https://en.wikipedia.org/wiki/Steve_Lacy"
+  },
+  "solange": {
+    "src": "portraits/solange.jpg",
+    "credit": "Raph_PH",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Solange_Knowles,_Bonnaroo_Music_and_Arts_Festival_2019_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Solange_Knowles"
+  },
+  "brian-eno": {
+    "src": "portraits/brian-eno.jpg",
+    "credit": "How We Get To Next",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brian_Eno_2015.png",
+    "page": "https://en.wikipedia.org/wiki/Brian_Eno"
+  },
+  "max-richter": {
+    "src": "portraits/max-richter.jpg",
+    "credit": "Harald Krichel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Max_Richter_at_the_2026_Berlin_International_Film_Festival-68476.jpg",
+    "page": "https://en.wikipedia.org/wiki/Max_Richter"
+  },
+  "ryuichi-sakamoto": {
+    "src": "portraits/ryuichi-sakamoto.jpg",
+    "credit": "KAB America",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ryuichi_Sakamoto_side.jpg",
+    "page": "https://en.wikipedia.org/wiki/Ryuichi_Sakamoto"
+  },
+  "harold-budd": {
+    "src": "portraits/harold-budd.jpg",
+    "credit": "Masao Nakagami",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Harold_Budd_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Harold_Budd"
+  },
+  "kiasmos": {
+    "src": "portraits/kiasmos.jpg",
+    "credit": "Paulgg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kiasmos_performing_in_San_Francisco_2015.jpg",
+    "page": "https://en.wikipedia.org/wiki/Kiasmos"
+  },
+  "bonobo": {
+    "src": "portraits/bonobo.jpg",
+    "credit": "Krists Luhaers",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:RF_2806_Bonobo_Krists_Luhaers-16_(35611151756)_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Bonobo_(musician)"
+  },
+  "tycho": {
+    "src": "portraits/tycho.jpg",
+    "credit": "Saul Torres",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tycho_2012.jpg",
+    "page": "https://en.wikipedia.org/wiki/Tycho_(musician)"
+  },
+  "four-tet": {
+    "src": "portraits/four-tet.jpg",
+    "credit": "Chris Pimlott",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Four_Tet_2004-04-04_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Four_Tet"
+  },
+  "caribou": {
+    "src": "portraits/caribou.jpg",
+    "credit": "AlexReynolds at English Wikipedia",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Daniel_Victor_Snaith_2005.jpg",
+    "page": "https://en.wikipedia.org/wiki/Dan_Snaith"
+  },
+  "floating-points": {
+    "src": "portraits/floating-points.jpg",
+    "credit": "Fred von Lohmann",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Floating_Points_at_Coachella_2017_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Floating_Points"
+  },
+  "washed-out": {
+    "src": "portraits/washed-out.jpg",
+    "credit": "Sam Prickett",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Washed_Out_2016.jpg",
+    "page": "https://en.wikipedia.org/wiki/Washed_Out"
+  },
+  "toro-y-moi": {
+    "src": "portraits/toro-y-moi.jpg",
+    "credit": "Carlos Solares from Mexico City, Mexico",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Toro_y_moi.jpg",
+    "page": "https://en.wikipedia.org/wiki/Toro_y_Moi"
+  },
+  "kaytranada": {
+    "src": "portraits/kaytranada.jpg",
+    "credit": "The Come Up Show",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Kaytranada_2016_September.jpg",
+    "page": "https://en.wikipedia.org/wiki/Kaytranada"
+  },
+  "zero-7": {
+    "src": "portraits/zero-7.jpg",
+    "credit": "AZAdam",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sia_Furler_and_Zero_7_in_concert.jpg",
+    "page": "https://en.wikipedia.org/wiki/Zero_7"
+  },
+  "massive-attack": {
+    "src": "portraits/massive-attack.jpg",
+    "credit": "Platonova Alina",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Massive_Attack,_Saint-Petersburg,_2010-09-26_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Massive_Attack"
+  },
+  "portishead": {
+    "src": "portraits/portishead.jpg",
+    "credit": "Stefan64",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Portishead13b.jpg",
+    "page": "https://en.wikipedia.org/wiki/Portishead_(band)"
+  },
+  "royksopp": {
+    "src": "portraits/royksopp.jpg",
+    "credit": "Stian Andersen",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Royksopp_2014-09-29_001_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/R%C3%B6yksopp"
+  },
+  "joni-mitchell": {
+    "src": "portraits/joni-mitchell.jpg",
+    "credit": "Library of Congress Life",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Joni_Mitchell_2021_Kennedy_Center_Honors_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Joni_Mitchell"
+  },
+  "bon-iver": {
+    "src": "portraits/bon-iver.jpg",
+    "credit": "danieljordahl from Östersund, Sweden",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bon_Iver@Stockholm.jpg",
+    "page": "https://en.wikipedia.org/wiki/Bon_Iver"
+  },
+  "sufjan-stevens": {
+    "src": "portraits/sufjan-stevens.jpg",
+    "credit": "https://www.flickr.com/people/51458030@N08 digboston, Nina Corcoran",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sufjan_Stevens_performing_at_Pitchfork,_2016.jpg",
+    "page": "https://en.wikipedia.org/wiki/Sufjan_Stevens"
+  },
+  "jose-gonzalez": {
+    "src": "portraits/jose-gonzalez.jpg",
+    "credit": "Krists Luhaers",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:POS17_@Kristsll-640_(36005372005)_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Jos%C3%A9_Gonz%C3%A1lez_(singer)"
+  },
+  "adrianne-lenker": {
+    "src": "portraits/adrianne-lenker.jpg",
+    "credit": "Raph_PH",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Adrianne_Lenker_(53914800251).jpg",
+    "page": "https://en.wikipedia.org/wiki/Adrianne_Lenker"
+  },
+  "phoebe-bridgers": {
+    "src": "portraits/phoebe-bridgers.jpg",
+    "credit": "Raph_PH",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BoygeniusKingstonEarly240823_(29_of_45)_(53138924957)_Cropped.jpg",
+    "page": "https://en.wikipedia.org/wiki/Phoebe_Bridgers"
+  },
+  "fleet-foxes": {
+    "src": "portraits/fleet-foxes.jpg",
+    "credit": "Fred von Lohmann",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fleet_Foxes_Coachella_2.jpg",
+    "page": "https://en.wikipedia.org/wiki/Fleet_Foxes"
+  },
+  "big-thief": {
+    "src": "portraits/big-thief.jpg",
+    "credit": "Rebecca Sowell",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Big_Thief_performing_at_The_National%27s_Homecoming_festival_in_Cincinnati,_Ohio_-_April_29,_2018.jpg",
+    "page": "https://en.wikipedia.org/wiki/Big_Thief"
+  },
+  "vashti-bunyan": {
+    "src": "portraits/vashti-bunyan.jpg",
+    "credit": "Raph_PH",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:VashtiBBarbican020422_(2_of_24).jpg",
+    "page": "https://en.wikipedia.org/wiki/Vashti_Bunyan"
+  },
+  "feist": {
+    "src": "portraits/feist.jpg",
+    "credit": "Raph_PH",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:FeistRoundhouse090923_(19_of_58)_(53177605565)_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Feist_(singer)"
+  },
+  "simon-garfunkel": {
+    "src": "portraits/simon-garfunkel.jpg",
+    "credit": "GAC-General Artists Corporation-management and Columbia Records, their recording company",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Simon_and_Garfunkel_1968.jpg",
+    "page": "https://en.wikipedia.org/wiki/Simon_%26_Garfunkel"
+  },
+  "elliott-smith": {
+    "src": "portraits/elliott-smith.jpg",
+    "credit": "llaurens",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Elliott_Smith.jpg",
+    "page": "https://en.wikipedia.org/wiki/Elliott_Smith"
+  },
+  "bruno-major": {
+    "src": "portraits/bruno-major.jpg",
+    "credit": "Philippine International Convention Center",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Bruno_Major.jpg",
+    "page": "https://www.wikidata.org/wiki/Q59660239"
+  },
+  "chet-baker": {
+    "src": "portraits/chet-baker.jpg",
+    "credit": "Studio Harcourt.",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:ChetBaker-StudioHarcourt-1955.png",
+    "page": "https://www.wikidata.org/wiki/Q2274"
+  },
+  "diana-krall": {
+    "src": "portraits/diana-krall.jpg",
+    "credit": "José Goulão from Lisbon, Portugal",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Diana_Krall_08.jpg",
+    "page": "https://www.wikidata.org/wiki/Q155879"
+  },
+  "gen-hoshino": {
+    "src": "portraits/gen-hoshino.jpg",
+    "credit": "Space Shower Network.",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gen_hoshino.jpg",
+    "page": "https://www.wikidata.org/wiki/Q11286857"
+  },
+  "boy-pablo": {
+    "src": "portraits/boy-pablo.jpg",
+    "credit": "Tore Sætre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Boy_Pablo_Piknik_i_Parken_2019_(170641).jpg",
+    "page": "https://www.wikidata.org/wiki/Q96308743"
+  },
+  "marcos-valle": {
+    "src": "portraits/marcos-valle.jpg",
+    "credit": "Abramus - Associação Brasileira de Música e Artes",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marcos_Valle_(TK1ZWDSV5g4_-_1920x1080_-_9m16s).png",
+    "page": "https://www.wikidata.org/wiki/Q3039180"
+  },
+  "milton-nascimento": {
+    "src": "portraits/milton-nascimento.jpg",
+    "credit": "Unknown Unknown",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Milton_do_Nascimento_(1972).tif",
+    "page": "https://www.wikidata.org/wiki/Q542847"
+  },
+  "ceu": {
+    "src": "portraits/ceu.jpg",
+    "credit": "festivalsensacional",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2023-06-24_Baile_Reggae_da_C%C3%A9u_no_Festival_Sensacional,_26_(C%C3%A9u).jpg",
+    "page": "https://www.wikidata.org/wiki/Q468000"
+  },
+  "kamasi-washington": {
+    "src": "portraits/kamasi-washington.jpg",
+    "credit": "Ice Boy Tell",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kamasi_Washington_(ZMF_2019)_IMGP8386.jpg",
+    "page": "https://www.wikidata.org/wiki/Q16221677"
+  },
+  "pharoah-sanders": {
+    "src": "portraits/pharoah-sanders.jpg",
+    "credit": "Dmitry Scherbie New York",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pharoah_Sanders_photo.jpg",
+    "page": "https://www.wikidata.org/wiki/Q470617"
+  },
+  "nubya-garcia": {
+    "src": "portraits/nubya-garcia.jpg",
+    "credit": "Schorle",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nubya_Garcia_INNt%C3%B6ne_01.jpg",
+    "page": "https://www.wikidata.org/wiki/Q58191150"
+  },
+  "ezra-collective": {
+    "src": "portraits/ezra-collective.jpg",
+    "credit": "Raph_PH",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:EzraCollectiveRAH071123_(48_of_48)_(53318217359).jpg",
+    "page": "https://www.wikidata.org/wiki/Q78045434"
+  },
+  "snarky-puppy": {
+    "src": "portraits/snarky-puppy.jpg",
+    "credit": "michalgarcia.com",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Snarkypuppy-photo-michalgarcia.jpg",
+    "page": "https://www.wikidata.org/wiki/Q7547407"
+  },
+  "mulatu-astatke": {
+    "src": "portraits/mulatu-astatke.jpg",
+    "credit": "Tore Sætre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mulatu_Astatke_Cosmopolite_2017_(221840).jpg",
+    "page": "https://www.wikidata.org/wiki/Q382901"
+  },
+  "common": {
+    "src": "portraits/common.jpg",
+    "credit": "Steven Pisano - Feast of Music from New York City, United States",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Common_-_2018_(41963868844)_(cropped).jpg",
+    "page": "https://www.wikidata.org/wiki/Q286022"
+  },
+  "jill-scott": {
+    "src": "portraits/jill-scott.jpg",
+    "credit": "Simba Madziva",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:JillScott.jpg",
+    "page": "https://www.wikidata.org/wiki/Q232592"
+  },
+  "her": {
+    "src": "portraits/her.jpg",
+    "credit": "Authentic Culture Network",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:H.E.R._at_Billboard_Women_In_Music,_March_2022.jpg",
+    "page": "https://www.wikidata.org/wiki/Q30639849"
+  },
+  "jordan-rakei": {
+    "src": "portraits/jordan-rakei.jpg",
+    "credit": "3voor12",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jordan_Rakei_-_Add_The_Bassline_%26_Wild_Fire_(live_at_Lowlands_2018)_(dWSTyWC6jkE_-_1920x1080_-_5m38s).png",
+    "page": "https://www.wikidata.org/wiki/Q55583815"
+  },
+  "snoh-aalegra": {
+    "src": "portraits/snoh-aalegra.jpg",
+    "credit": "Unknown author",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Snoh_Aalegra_April_2016_(cropped_portrait).jpg",
+    "page": "https://www.wikidata.org/wiki/Q4970416"
+  },
+  "masego": {
+    "src": "portraits/masego.jpg",
+    "credit": "Matthijs Mekking",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Masego.jpg",
+    "page": "https://www.wikidata.org/wiki/Q55622353"
+  },
+  "nils-frahm": {
+    "src": "portraits/nils-frahm.jpg",
+    "credit": "Smial ( talk )",
+    "license": "FAL",
+    "licenseUrl": "http://artlibre.org/licence/lal/en",
+    "source": "https://commons.wikimedia.org/wiki/File:Nils_Frahm_(Traumzeit_Festival_2014)_IMGP4651_smial_wp.jpg",
+    "page": "https://www.wikidata.org/wiki/Q1493073"
+  },
+  "olafur-arnalds": {
+    "src": "portraits/olafur-arnalds.jpg",
+    "credit": "theorb ( talk )",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Olafur_Arnalds.jpg",
+    "page": "https://www.wikidata.org/wiki/Q292972"
+  },
+  "joep-beving": {
+    "src": "portraits/joep-beving.jpg",
+    "credit": "Herbert Kuller",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Joep_beving-1492719318_(cropped).jpg",
+    "page": "https://www.wikidata.org/wiki/Q29317677"
+  },
+  "hania-rani": {
+    "src": "portraits/hania-rani.jpg",
+    "credit": "Schorle",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hania_Rani_Inntoene_02.jpg",
+    "page": "https://www.wikidata.org/wiki/Q65169465"
+  },
+  "grouper": {
+    "src": "portraits/grouper.jpg",
+    "credit": "Greg Neate",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Liz_Harris_Grouper.png",
+    "page": "https://www.wikidata.org/wiki/Q4951034"
+  },
+  "ludovico-einaudi": {
+    "src": "portraits/ludovico-einaudi.jpg",
+    "credit": "Meghdad Madadi",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ludovico_Einaudi_in_Tehran_12_(cropped)2.jpg",
+    "page": "https://www.wikidata.org/wiki/Q83182"
+  },
+  "thievery-corporation": {
+    "src": "portraits/thievery-corporation.jpg",
+    "credit": "Sean Phillips from Fairfax, VA, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Thievery-Corporation.jpg",
+    "page": "https://www.wikidata.org/wiki/Q546930"
+  },
+  "nightmares-on-wax": {
+    "src": "portraits/nightmares-on-wax.jpg",
+    "credit": "Martin Terber",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:DJ_E.A.S.E._(Nightmares_on_Wax)_at_Sidarta_Lounge.jpg",
+    "page": "https://www.wikidata.org/wiki/Q928905"
+  },
+  "iron-and-wine": {
+    "src": "portraits/iron-and-wine.jpg",
+    "credit": "Andy Witchger",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sam_Beam_-_Iron_and_Wine_(52413563571)_(cropped2).jpg",
+    "page": "https://www.wikidata.org/wiki/Q361881"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "favorites": [
+    "cero",
+    "laufey"
+  ],
+  "favoriteTracks": [
+    "laufey--1",
+    "nujabes--2"
+  ],
+  "heard": [
+    "cero",
+    "laufey",
+    "nujabes",
+    "lamp"
+  ],
+  "savedRoutes": [
+    {
+      "id": "r-old-1",
+      "name": "Old rainy route",
+      "nodeIds": [
+        "norah-jones",
+        "laufey",
+        "lamp",
+        "tatsuro-yamashita",
+        "cero"
+      ],
+      "edges": [],
+      "createdAt": 1733000000000
+    }
+  ],
+  "customArtists": [],
+  "customBridges": [],
+  "theme": "light",
+  "view": "grid"
+}

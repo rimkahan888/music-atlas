@@ -1,0 +1,95 @@
+{
+  "app": "music-atlas",
+  "exportedAt": "2026-12-05T22:28:49.687Z",
+  "version": 1,
+  "favorites": [
+    "cero"
+  ],
+  "favoriteTracks": [],
+  "heard": [
+    "khruangbin",
+    "norah-jones",
+    "lianne-la-havas",
+    "cleo-sol",
+    "olivia-dean",
+    "cero"
+  ],
+  "savedRoutes": [
+    {
+      "id": "route-mxazhk90-b3xb",
+      "name": "Norah Jones \u2192 Olivia Dean",
+      "nodeIds": [
+        "norah-jones",
+        "lianne-la-havas",
+        "cleo-sol",
+        "olivia-dean"
+      ],
+      "edges": [
+        {
+          "id": "lianne-la-havas__norah-jones",
+          "source": "lianne-la-havas",
+          "target": "norah-jones",
+          "distance": 2,
+          "reason": "Guitar-and-voice soul with jazz phrasing.",
+          "short": "jazz soul \u2192 velvet jazz"
+        },
+        {
+          "id": "lianne-la-havas__cleo-sol",
+          "source": "lianne-la-havas",
+          "target": "cleo-sol",
+          "distance": 1,
+          "reason": "Intimate London neo-soul.",
+          "short": "guitar soul \u2192 velvet soul"
+        },
+        {
+          "id": "cleo-sol__olivia-dean",
+          "source": "cleo-sol",
+          "target": "olivia-dean",
+          "distance": 2,
+          "reason": "Warm British soul with understated grace.",
+          "short": "velvet soul \u2192 soul pop"
+        }
+      ],
+      "createdAt": 1796509723347
+    }
+  ],
+  "customArtists": [
+    {
+      "id": "custom-vulfmon-x1",
+      "name": "Vulfmon",
+      "cluster": "instrumental-groove",
+      "genres": [
+        "Funk"
+      ],
+      "moods": [
+        "upbeat"
+      ],
+      "energy": 4,
+      "lightness": 4,
+      "blurb": "Added by hand.",
+      "tracks": [
+        {
+          "id": "custom-vulfmon-x1--1",
+          "title": "Back Pocket",
+          "youtubeId": "tBeNa7Hk-Sw"
+        }
+      ],
+      "initialPos": {
+        "x": 900,
+        "y": 600
+      }
+    }
+  ],
+  "customBridges": [
+    {
+      "id": "custom-vulfmon-x1__khruangbin",
+      "source": "custom-vulfmon-x1",
+      "target": "khruangbin",
+      "distance": 2,
+      "reason": "Groove first, words second.",
+      "isCustom": true
+    }
+  ],
+  "theme": "dark",
+  "view": "map"
+}

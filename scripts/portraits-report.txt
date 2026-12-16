@@ -1,0 +1,198 @@
+nujabes: lead image Nujabes_sig.svg is not a photo (signature/logo/cover), skipped
+norah-jones: ok "Norah Jones" (singer-songwriter) NorahJones-byPhilipRomano3.jpg (CC BY 4.0)
+90s-pop: skipped (listed as null)
+indie: skipped (listed as null)
+laufey: ok "Laufey (singer)" (from the start) Laufey_performing_at_Wiener_Stadthalle_in_Vienna,_Austria_on_February_26th_2026_-_29.jpg (CC BY-SA 4.0)
+getz-gilberto: skipped (listed as null)
+bruno-major: "Bruno Major" has no lead image
+olivia-dean: ok "Olivia Dean" ((listed by hand)) Olivia_Dean_-_Sabrina_Carpenter_at_BST_Hyde_Park_-_20250706_-_115_(cropped)_(cropped).jpg (CC BY 4.0)
+gretchen-parlato: ok "Gretchen Parlato" (vocal jazz) Gretchen_Parlato.jpg (CC BY-SA 2.0)
+khruangbin: ok "Khruangbin" ((listed by hand)) Khruangbin_am_Haldern_Pop_Festival_2019_-_09_-_Foto_Alexander_Kellner.jpg (CC BY-SA 4.0)
+uyama-hiroto: no matching page
+hermanos-gutierrez: ok "Hermanos Gutiérrez" (latin instrumental) Hermanos_Gutiérrez_at_Istanbul_Jazz_Festival_20250702_09.jpg (CC BY 4.0)
+badbadnotgood: ok "BadBadNotGood" (jazz) BadBadNotGood20172.jpg (CC BY-SA 4.0)
+tom-misch: ok "Tom Misch" ((listed by hand)) Tom_Misch,_The_Novo,_April_2018_(cropped).jpg (CC BY 2.0)
+lamp: ok "Lamp (band)" (yume utsutsu) Lamp_performing_at_the_McMenamin’s_Crystal_Ballroom_in_October_2024.jpg (CC BY-SA 4.0)
+tatsuro-yamashita: ok "Tatsuro Yamashita" (city pop) Tatsuro_Yamashita,_2005_(forward_crop).jpg (CC BY-SA 2.0)
+cero: "Cero (band)" has no lead image
+ichiko-aoba: ok "Ichiko Aoba" (japanese folk) WeyesBloodHamSmth131123_(1_of_38)_(53331891033)_(cropped).jpg (CC BY 2.0)
+cornelius: ok "Cornelius (musician)" (shibuya-kei) Keigo_Oyamada_and_Ryuichi_Sakamoto_(cropped).jpg (CC BY 2.0)
+leon-bridges: ok "Leon Bridges" (coming home) Leon_Bridges_-_First_Avenue_-_Gold-Diggers_Sound_-_10-02-2021_-_109_(cropped).jpg (CC BY 2.0)
+anderson-paak: ok "Anderson .Paak" ((listed by hand)) 'K-Pops!'_director_Anderson_.Paak_at_the_2024_Toronto_International_Film_Festival_5_(Cropped).jpg (CC BY-SA 4.0)
+cleo-sol: "Cleo Sol" has no lead image
+lianne-la-havas: ok "Lianne La Havas" ((listed by hand)) LianneLaHavas_June2013_2.jpg (CC BY 2.0)
+michael-kiwanuka: ok "Michael Kiwanuka" (love & hate) Glasto24_2806_300624_(47_of_382)_(53837926593)_(cropped).jpg (CC BY 2.0)
+limperatrice: ok "L'Impératrice" ((listed by hand)) NDLE2025LImperatrice_4.jpg (CC BY 4.0)
+parcels: ok "Parcels (band)" (tieduprightnow) Parcels_-_Kosmonaut_Festival_2017_14.jpg (CC BY-SA 4.0)
+phoenix: ok "Phoenix (French band)" (synth-pop) PhoenixBrixton161122_(54_of_76)_(52504827627).jpg (CC BY 2.0)
+air: ok "Air (French band)" (sexy boy) Air_(band)_playing_in_2010.jpg (CC BY 2.0)
+polo-pan: skipped (listed as null)
+men-i-trust: ok "Men I Trust" (tailwhip) Men_I_Trust_@_The_Belasco_10_16_2021_(51784136254).jpg (CC BY 2.0)
+clairo: ok "Clairo" ((listed by hand)) Clairo_-_Sabrina_Carpenter_at_BST_Hyde_Park_-_20250706_-_100_(cropped).jpg (CC BY 4.0)
+beabadoobee: ok "Beabadoobee" (the perfect pair) MitskiAPE180824_(15_of_116)_(53940847601)_(cropped_2).jpg (CC BY 2.0)
+faye-webster: ok "Faye Webster" ((listed by hand)) Faye_Webster_by_Sanchez_Productions.jpg (CC BY-SA 4.0)
+mac-demarco: ok "Mac DeMarco" (salad days) Mac_Demarco_Brooklyn311219-37_(49411216567)_(cropped).jpg (CC BY 2.0)
+chet-baker: no matching page · rejected "Chet Baker" is not a music page ("American jazz trumpeter and vocalist (1929–1988)")
+astrud-gilberto: ok "Astrud Gilberto" (bossa nova) Astrud_Gilberto_1966_(cropped).jpg (CC0)
+tom-jobim: ok "Antônio Carlos Jobim" (bossa nova) Antônio_Carlos_Jobim_(cropped).jpg (Public domain)
+melody-gardot: ok "Melody Gardot" (bossa nova) Melody_Gardot_at_Newport_2008.jpg (CC BY-SA 3.0)
+stacey-kent: ok "Stacey Kent" (name and a genre word) Stacey_Kent_-_09.03.31.Mme.Le.Chevalier.jpg (Public domain)
+samara-joy: ok "Samara Joy" (linger awhile) Samara_Joy_INNtöne_12.jpg (CC BY-SA 4.0)
+diana-krall: no matching page · rejected "Diana Krall" intro doesn't mention Diana Krall's genres or tracks
+madeleine-peyroux: ok "Madeleine Peyroux" (name and a genre word) Madeleine_Peyroux_(ZMF_2019)_crop.jpg (CC BY-SA 4.0)
+vulfpeck: ok "Vulfpeck" (name and a genre word) Cory_Wong-with_Vulfpeck-at-crystal-ballroom-may-26-2017_(cropped).jpg (CC BY 2.0)
+cory-wong: ok "Cory Wong" (funk) Cory_Wong,_Fredrikstad_(Norway),_2_April_2022_(cropped).jpg (CC BY-SA 4.0)
+mildlife: ok "Mildlife" (psychedelic) Mildlife.jpg (CC BY-SA 4.0)
+glass-beams: no matching page · rejected "Glass Beams" intro doesn't mention Glass Beams's genres or tracks
+el-michels-affair: "El Michels Affair" has no lead image
+surprise-chef: no matching page · rejected "Surprise Chef" is not a music page ("2001 Australian TV series or program")
+budos-band: ok "The Budos Band" (afro-soul) The_Budos_Band_by_Dan_Depew.png (CC BY 4.0)
+kiefer: no matching page · rejected "Kiefer" is not a music page ("Surname list"); "Kiefer (musician)" intro doesn't mention Kiefer's genres or tracks
+mariya-takeuchi: ok "Mariya Takeuchi" (city pop) Mariya_Takeuchi_(cropped).jpg (CC0)
+taeko-ohnuki: "Taeko Onuki" has no lead image
+haruomi-hosono: ok "Haruomi Hosono" (name and a genre word) Hosono_Haruomi_from_"No_Smoking"_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2019_(49013189233).jpg (CC BY 2.0)
+anri: ok "Anri" (city pop) AnriLA22023_(cropped).jpg (CC BY-SA 4.0)
+miki-matsubara: "Miki Matsubara" has no lead image
+ymo: ok "Yellow Magic Orchestra" (electronic) Yellow_Magic_Orchestra_YMO_(1981_Press_Photo).jpg (Public domain)
+fishmans: "Fishmans" has no lead image
+suchmos: "Suchmos" has no lead image
+gen-hoshino: no matching page · rejected "Gen Hoshino" intro doesn't mention Gen Hoshino's genres or tracks
+bill-withers: ok "Bill Withers" (soul) Bill_Withers_1976.JPG (Public domain)
+curtis-mayfield: ok "Curtis Mayfield" (soul) Curtis_Mayfield.png (CC BY-SA 3.0 nl)
+al-green: ok "Al Green" (soul) Al_Green_in_Washington_D.C_(cropped).jpg (CC BY-SA 2.0)
+marvin-gaye: ok "Marvin Gaye" (soul) Marvin_Gaye_in_1973.jpg (Public domain)
+amy-winehouse: ok "Amy Winehouse" (jazz) Amy_Winehouse_f4962007_crop.jpg (CC BY-SA 2.0 fr)
+charles-bradley: ok "Charles Bradley (singer)" (soul) Charles_Bradley_-_The_Menahan_Street_Band_(Jazz_Fest_Wien_2011)_27.jpg (CC BY-SA 3.0)
+durand-jones: ok "Durand Jones & The Indications" (name and a genre word) Durand_Jones_&_the_Indications_am_Haldern_Pop_Festival_2019-01_-_Foto_Martin_Schumann.jpg (CC BY-SA 4.0)
+black-pumas: ok "Black Pumas" (psychedelic soul) Black_Pumas_(53973773545).jpg (CC BY 2.0)
+thee-sacred-souls: ok "Thee Sacred Souls" (name and a genre word) Josh_Lane_of_TheeSacredSouls_at_the_2025_Newport_Jazz_Festival.jpg (CC BY-SA 4.0)
+daft-punk: ok "Daft Punk" (french house) Daft_Punk_in_2013_2-_centered.jpg (CC BY 4.0)
+breakbot: ok "Breakbot" (baby i'm yours) Breakbot_(cropped)_2.jpg (CC BY-SA 3.0)
+lewis-ofman: ok "Lewis OfMan" (name and a genre word) Lewis_OfMan_2022.jpg (CC BY-SA 4.0)
+sebastien-tellier: ok "Sébastien Tellier" (name and a genre word) Sébastien_Tellier_@_Dour_2012_(8582479508).jpg (CC0)
+la-femme: ok "La Femme (band)" (name and a genre word) NDLE2023LaFemme_5.jpg (CC BY 4.0)
+justice: ok "Justice (band)" (electro) RF_2806_Justice_Krists_Luhaers-16_(35520092001)_(cropped).jpg (CC BY 2.0)
+christine-queens: ok "Rahim Redcar" (christine) TorinoChristine_1.jpg (CC BY 4.0)
+kavinsky: ok "Kavinsky" (name and a genre word) Kavinsky.jpg (Public domain)
+beach-house: ok "Beach House" (dream pop) Beach_House_at_House_of_Blues_San_Diego_on_July_1_2012.jpg (CC BY-SA 2.0)
+alvvays: ok "Alvvays" (indie pop) Alvvays_(52517795500)_(cropped).jpg (CC BY 2.0)
+japanese-breakfast: ok "Japanese Breakfast" (indie pop) Japanese_Breakfast_(41743545194).jpg (CC BY-SA 2.0)
+mitski: ok "Mitski" (my love mine all mine) Mitski_at_Day_In_Day_Out_Festival_03.jpg (CC BY 2.0)
+cigarettes-after-sex: ok "Cigarettes After Sex" (dream pop) POS17_@Kristsll-197_(35166607974).jpg (CC BY 2.0)
+boy-pablo: no matching page
+rex-orange-county: ok "Rex Orange County" (bedroom pop) Rex_Orange_County_-_Photo_by_Skyler_Pradhan_(cropped).jpg (CC BY-SA 4.0)
+mazzy-star: ok "Mazzy Star" (fade into you) Mazzy_Star.jpg (CC BY 2.0)
+cocteau-twins: ok "Cocteau Twins" (dream pop) Cocteau_Twins,_The_Moon_and_the_Melodies_1986_(cropped)_(cropped).jpg (Public domain)
+caetano-veloso: ok "Caetano Veloso" (tropicalia) Caetano_Veloso_(cropped).jpg (CC BY 2.0)
+gilberto-gil: ok "Gilberto Gil" (tropicalia) 22.05.2026_-_Gilberto_Gil_(cropped).jpg (CC BY-SA 4.0)
+jorge-ben-jor: ok "Jorge Ben" (mas que nada) Jorge_Ben,_1972.jpg (Public domain)
+marcos-valle: no matching page · rejected "Marcos Valle" intro doesn't mention Marcos Valle's genres or tracks
+tim-maia: ok "Tim Maia" (funk) TIM_MAIA_SONIA_D'ALMEIDA_1987.jpg (CC BY-SA 3.0)
+gal-costa: ok "Gal Costa" (tropicalia) Gal_Costa_e_André_Midani_(Década_de_1970)_(cropped_2).jpg (Public domain)
+os-mutantes: ok "Os Mutantes" (tropicalia) Os_Mutantes.jpg (Public domain)
+elis-regina: ok "Elis Regina" (aguas de marco) Elis_Regina_1965.jpg (Public domain)
+milton-nascimento: no matching page · rejected "Milton Nascimento" intro doesn't mention Milton Nascimento's genres or tracks
+azymuth: ok "Azymuth" (brazilian jazz-funk) Azymuth_-_2019_interview_screenshot.png (CC BY 3.0)
+ceu: no matching page · rejected "Céu" intro doesn't mention Céu's genres or tracks
+seu-jorge: ok "Seu Jorge" (samba) Seu_Jorge.jpg (CC BY-SA 2.0)
+bebel-gilberto: ok "Bebel Gilberto" (bossa nova) Bebel_Gilberto_Budapest.jpg (CC BY-SA 2.0)
+arthur-verocai: no matching page · rejected "Arthur Verocai" intro doesn't mention Arthur Verocai's genres or tracks
+kamasi-washington: no matching page · rejected "Kamasi Washington" intro doesn't mention Kamasi Washington's genres or tracks
+alice-coltrane: ok "Alice Coltrane" (spiritual jazz) Alice_Coltrane_1972.jpg (Public domain)
+pharoah-sanders: no matching page · rejected "Pharoah Sanders" is not a music page ("American jazz saxophonist (1940–2022)")
+yussef-dayes: no matching page · rejected "Yussef Dayes" is not a music page ("English jazz drummer (born 1992)")
+nubya-garcia: no matching page · rejected "Nubya Garcia" intro doesn't mention Nubya Garcia's genres or tracks
+ezra-collective: no matching page · rejected "Ezra Collective" is not a music page ("British jazz quintet")
+alfa-mist: ok "Alfa Mist" (jazz) Alfa_Mist,_Maassilo_Rotterdam_20_november_2022_-_Alfa_Mist_(52514291025).jpg (CC0)
+makaya-mccraven: ok "Makaya McCraven" (jazz) Bobby_Broom_Trio_-_INNtöne_Jazzfestival_2013_Makaye_McCraven.jpg (CC BY-SA 3.0)
+robert-glasper: ok "Robert Glasper" (jazz) RG_Trio_3.jpg (CC BY-SA 4.0)
+esperanza-spalding: ok "Esperanza Spalding" (jazz) Esperanza_Spalding_2026.jpg (CC BY-SA 4.0)
+gogo-penguin: ok "GoGo Penguin" (name and a genre word) GoGo_Penguin_Wien_2018-11-01.jpg (CC BY-SA 4.0)
+snarky-puppy: no matching page · rejected "Snarky Puppy" is not a music page ("American jazz ensemble")
+herbie-hancock: ok "Herbie Hancock" (jazz) Herbie_Hancock_2023.jpg (CC0)
+butcher-brown: no matching page · rejected "Butcher Brown" is not a music page ("American jazz quintet (2009–present)")
+fela-kuti: ok "Fela Kuti" (afrobeat) Fela_Kuti_circa_1986.jpg (Public domain)
+ebo-taylor: ok "Ebo Taylor" (highlife) Ebo_Taylor.jpg (CC BY-SA 4.0)
+mulatu-astatke: no matching page · rejected "Mulatu Astatke" is not a music page ("Ethiopian multi-instrumentalist (born 1943)")
+ali-farka-toure: ok "Ali Farka Touré" (desert blues) Ali_Farka_Toure.jpg (Public domain)
+tinariwen: ok "Tinariwen" (desert blues) Tinariwen-Bardentreffen_2010.jpg (CC BY-SA 3.0)
+bombino: ok "Bombino (musician)" (name and a genre word) Bombino_Niederstetten_02.JPG (CC BY-SA 3.0)
+altin-gun: ok "Altın Gün" (name and a genre word) Festival_des_Vieilles_Charrues_2018_-_Altin_Gün_-_024.jpg (CC BY-SA 4.0)
+mdou-moctar: ok "Mdou Moctar" (name and a genre word) Mdou_Moctar_(15609545012).jpg (CC BY-SA 2.0)
+orchestra-baobab: ok "Orchestra Baobab" (mbalax) Orch_baob_062608_001.jpg (CC BY-SA 3.0)
+tony-allen: ok "Tony Allen (musician)" (afrobeat) Tony_Allen_med_band_cropped_(231308).jpg (CC BY-SA 4.0)
+antibalas: ok "Antibalas" (afrobeat) Antibalas_afrobeat_orchestra.jpg (CC BY-SA 2.0)
+william-onyeabor: no matching page · rejected "William Onyeabor" intro doesn't mention William Onyeabor's genres or tracks
+songhoy-blues: ok "Songhoy Blues" (bamako) Songhoy_Blues_at_Rough_Trade_(16627379201).jpg (CC BY 2.0)
+kokoroko: ok "Kokoroko" (abusey junction) Kokoroko_Glastonbury_2019_West_Holts_-002.jpg (CC BY-SA 4.0)
+tribe-called-quest: ok "A Tribe Called Quest" (jazz rap) A_Tribe_Called_Quest_montage.png (CC BY-SA 4.0)
+j-dilla: "J Dilla" has no lead image
+madlib: ok "Madlib" (jazz) 4C1A9262-2_(cropped).jpg (CC BY-SA 4.0)
+mf-doom: ok "MF Doom" (doomsday) MF_Doom_-_Hultsfred_2011_(cropped).jpg (CC BY-SA 3.0)
+digable-planets: ok "Digable Planets" (jazz rap) 171_Digable_Planets_(5251694375).jpg (CC BY-SA 2.0)
+de-la-soul: ok "De La Soul" (alternative hip-hop) De_La_Soul_by_foto_di_matti.jpg (CC BY-SA 3.0)
+common: no matching page · rejected "Common" is a disambiguation page; "Common (rapper)" intro doesn't mention Common's genres or tracks
+pharcyde: ok "The Pharcyde" (alternative hip-hop) The_Pharcyde_at_Rock_the_Bells_2008_-5_(3179590686).jpg (CC BY-SA 2.0)
+mos-def: ok "Yasiin Bey" (conscious hip-hop) Mos_Def_-_Ilosaarirock_2012.jpg (CC BY-SA 3.0)
+mndsgn: no matching page · rejected "Mndsgn" intro doesn't mention Mndsgn's genres or tracks
+dj-okawari: "DJ Okawari" has no lead image
+dangelo: ok "D'Angelo" (neo-soul) D'Angelo_Pori_Jazz_2012_(cropped).jpg (CC BY-SA 3.0)
+erykah-badu: ok "Erykah Badu" (on & on) Erykah_Badu_at_EssenceFest_2025_-_01_(cropped).jpg (CC BY-SA 4.0)
+jill-scott: no matching page · rejected "Jill Scott" is a disambiguation page; "Jill Scott (singer)" intro doesn't mention Jill Scott's genres or tracks
+lauryn-hill: ok "Lauryn Hill" (doo wop (that thing)) Lauryn_Hill_Kongsberg_Jazzfestival_2019_(221758)_(cropped).jpg (CC BY-SA 4.0)
+daniel-caesar: ok "Daniel Caesar" (best part) Daniel_Caesar_-_Coachella_2018.jpg (CC BY 2.0)
+her: no matching page · rejected "H.E.R." intro doesn't mention H.E.R.'s genres or tracks
+jordan-rakei: no matching page · rejected "Jordan Rakei" intro doesn't mention Jordan Rakei's genres or tracks
+hiatus-kaiyote: ok "Hiatus Kaiyote" (jazz) Hiatus_Kaiyote_2013.jpg (CC BY 2.0)
+moonchild: no matching page · rejected "Moonchild" is a disambiguation page; "Moonchild" is a disambiguation page
+snoh-aalegra: no matching page · rejected "Snoh Aalegra" intro doesn't mention Snoh Aalegra's genres or tracks
+giveon: ok "Giveon" (heartbreak anniversary) Giveon_at_2026_Montreux_Jazz_Festival_-_Upright.png (CC BY-SA 4.0)
+steve-lacy: ok "Steve Lacy" (bad habit) Steve_Lacy_@_Rialto_Theatre.jpg (CC0)
+solange: ok "Solange Knowles" (cranes in the sky) Solange_Knowles,_Bonnaroo_Music_and_Arts_Festival_2019_(cropped).jpg (CC BY 2.0)
+masego: no matching page · rejected "Masego" is not a music page ("Name list"); "Masego (musician)" intro doesn't mention Masego's genres or tracks
+brian-eno: ok "Brian Eno" (ambient) Brian_Eno_2015.png (CC BY 3.0)
+nils-frahm: Nils_Frahm_(Traumzeit_Festival_2014)_IMGP4651_smial_wp.jpg licence "FAL" is not free, skipped
+olafur-arnalds: no matching page · rejected "Ólafur Arnalds" intro doesn't mention Ólafur Arnalds's genres or tracks
+max-richter: ok "Max Richter" (name and a genre word) Max_Richter_at_the_2026_Berlin_International_Film_Festival-68476.jpg (CC BY-SA 4.0)
+ryuichi-sakamoto: ok "Ryuichi Sakamoto" (electronic) Ryuichi_Sakamoto_side.jpg (CC BY 3.0)
+hiroshi-yoshimura: "Hiroshi Yoshimura" has no lead image
+midori-takada: "Midori Takada" has no lead image
+joep-beving: no matching page · rejected "Joep Beving" intro doesn't mention Joep Beving's genres or tracks
+hania-rani: no matching page · rejected "Hania Rani" intro doesn't mention Hania Rani's genres or tracks
+harold-budd: ok "Harold Budd" (piano) Harold_Budd_(cropped).jpg (CC BY-SA 2.0)
+kiasmos: ok "Kiasmos" (name and a genre word) Kiasmos_performing_in_San_Francisco_2015.jpg (CC BY-SA 4.0)
+grouper: no matching page · rejected "Grouper" is not a music page ("Family of fishes"); "Grouper (musician)" intro doesn't mention Grouper's genres or tracks
+ludovico-einaudi: no matching page · rejected "Ludovico Einaudi" intro doesn't mention Ludovico Einaudi's genres or tracks
+satoshi-ashikawa: no matching page · rejected "Satoshi Ashikawa" intro doesn't mention Satoshi Ashikawa's genres or tracks
+bonobo: ok "Bonobo (musician)" (electronic) RF_2806_Bonobo_Krists_Luhaers-16_(35611151756)_(cropped).jpg (CC BY 2.0)
+tycho: ok "Tycho (musician)" (name and a genre word) Tycho_2012.jpg (CC BY-SA 2.0)
+four-tet: ok "Four Tet" (electronic) Four_Tet_2004-04-04_(cropped).jpg (CC BY-SA 3.0)
+caribou: ok "Dan Snaith" (electronic) Daniel_Victor_Snaith_2005.jpg (CC BY 2.5)
+floating-points: ok "Floating Points" (electronic) Floating_Points_at_Coachella_2017_(cropped).jpg (CC0)
+washed-out: ok "Washed Out" (chillwave) Washed_Out_2016.jpg (CC BY-SA 4.0)
+toro-y-moi: ok "Toro y Moi" (chillwave) Toro_y_moi.jpg (CC BY-SA 2.0)
+kaytranada: ok "Kaytranada" (electronic) Kaytranada_2016_September.jpg (CC BY 2.5)
+thievery-corporation: no matching page · rejected "Thievery Corporation" intro doesn't mention Thievery Corporation's genres or tracks
+zero-7: ok "Zero 7" (destiny) Sia_Furler_and_Zero_7_in_concert.jpg (CC BY-SA 2.0)
+massive-attack: ok "Massive Attack" (trip-hop) Massive_Attack,_Saint-Petersburg,_2010-09-26_(cropped).jpg (CC BY-SA 3.0)
+portishead: ok "Portishead (band)" (trip-hop) Portishead13b.jpg (CC BY-SA 3.0)
+royksopp: ok "Röyksopp" (electronic) Royksopp_2014-09-29_001_(cropped).jpg (CC BY 3.0)
+nightmares-on-wax: no matching page · rejected "Nightmares on Wax" intro doesn't mention Nightmares on Wax's genres or tracks
+nick-drake: "Nick Drake" has no lead image
+joni-mitchell: ok "Joni Mitchell" (folk) Joni_Mitchell_2021_Kennedy_Center_Honors_(cropped).jpg (CC0)
+bon-iver: ok "Bon Iver" (indie folk) Bon_Iver@Stockholm.jpg (CC BY 2.0)
+sufjan-stevens: ok "Sufjan Stevens" (chicago) Sufjan_Stevens_performing_at_Pitchfork,_2016.jpg (CC BY 2.0)
+iron-and-wine: no matching page · rejected "Iron & Wine" intro doesn't mention Iron & Wine's genres or tracks
+jose-gonzalez: ok "José González (singer)" (indie folk) POS17_@Kristsll-640_(36005372005)_(cropped).jpg (CC BY 2.0)
+adrianne-lenker: ok "Adrianne Lenker" (folk) Adrianne_Lenker_(53914800251).jpg (CC BY 2.0)
+phoebe-bridgers: ok "Phoebe Bridgers" (indie folk) BoygeniusKingstonEarly240823_(29_of_45)_(53138924957)_Cropped.jpg (CC BY 2.0)
+fleet-foxes: ok "Fleet Foxes" (indie folk) Fleet_Foxes_Coachella_2.jpg (CC BY 2.0)
+big-thief: ok "Big Thief" (indie folk) Big_Thief_performing_at_The_National's_Homecoming_festival_in_Cincinnati,_Ohio_-_April_29,_2018.jpg (CC BY-SA 2.0)
+vashti-bunyan: ok "Vashti Bunyan" (diamond day) VashtiBBarbican020422_(2_of_24).jpg (CC BY 2.0)
+feist: ok "Feist (singer)" (indie pop) FeistRoundhouse090923_(19_of_58)_(53177605565)_(cropped).jpg (CC BY 2.0)
+simon-garfunkel: ok "Simon & Garfunkel" (the sound of silence) Simon_and_Garfunkel_1968.jpg (Public domain)
+elliott-smith: ok "Elliott Smith" (angeles) Elliott_Smith.jpg (CC BY-SA 3.0)
+
+coverage: 137 of 194 artists have a free Wikimedia portrait · {"ok":137,"noPage":38,"nullListed":4,"noImage":13,"notPhoto":1,"notFree":1,"error":0}
+written to /private/tmp/claude-501/s/191492059978/scratchpad/portraits-out/src/data/portraits.generated.json
+exit 0

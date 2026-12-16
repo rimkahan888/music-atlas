@@ -1,0 +1,63 @@
+Second portrait pass (clean-up round, 2026-12-09) · scripts/find-portraits-extra.mjs
+Sources: Wikidata P18, other-language Wikipedia lead images, the artist's Commons category. Free licences only
+(CC0, CC BY, CC BY-SA, public domain, FAL); the file's own description, title or categories must name the artist.
+Every accepted image was then checked by eye on a contact sheet.
+
+Result: 30 found, 29 kept (glass-beams rejected by eye: a distant festival stage with no visible band).
+Coverage: 137 → 166 of 192 artists. Credits/licences: src/data/portraits.generated.json.
+
+nujabes: Q462347 candidates rejected · Nujabes_sig.svg: not a photo
+bruno-major: ok via es.wikipedia "Bruno Major" lead image · Bruno_Major.jpg (Public domain) · "Bruno Major in Manila in 2024"
+uyama-hiroto: Q591617 ("Japanese musician and record producer") has no image on Wikidata, other-language pages or Commons
+cero: Q17231182 ("Japanese pop band") has no image on Wikidata, other-language pages or Commons
+cleo-sol: Q109781335 candidates rejected · Cleopatra_Zvezdana_Nikolic.jpg: its description doesn't name Cleo Sol
+chet-baker: ok via Wikidata Q2274 image (P18) · ChetBaker-StudioHarcourt-1955.png (Public domain) · "Chet Baker en 1955 (Studio Harcourt)"
+diana-krall: ok via Wikidata Q155879 image (P18) · Diana Krall 08.jpg (CC BY-SA 2.0) · "Diana Krall at Cool Jazz Fest, Oeiras, 30 July 2008"
+glass-beams: found via de.wikipedia "Glass Beams" lead image · Glass_Beams_2024.jpg (CC0) · REJECTED BY EYE: wide stage shot, band not visible
+el-michels-affair: Q54954450 ("New York City based instrumental band") has no image on Wikidata, other-language pages or Commons
+surprise-chef: no Wikidata item named "Surprise Chef" with a music description
+kiefer: Q107016680 ("American musician and producer") has no image on Wikidata, other-language pages or Commons
+taeko-ohnuki: Q11439213 ("Japanese singer-songwriter (1953-)") has no image on Wikidata, other-language pages or Commons
+miki-matsubara: Q3313730 candidates rejected · Miki_Matsubara.png: not on Commons
+fishmans: Q5455118 candidates rejected · FishmansBanda.jpg: not on Commons
+suchmos: Q22129264 ("Japanese rock band (2013-)") has no image on Wikidata, other-language pages or Commons
+gen-hoshino: ok via Wikidata Q11286857 image (P18) · Gen hoshino.jpg (CC BY 2.0) · "星野源。2016年6月5日公開。"
+boy-pablo: ok via Wikidata Q96308743 image (P18) · Boy Pablo Piknik i Parken 2019 (170641).jpg (CC BY-SA 4.0)
+marcos-valle: ok via Wikidata Q3039180 image (P18) · Marcos Valle (TK1ZWDSV5g4 - 1920x1080 - 9m16s).png (CC BY 3.0) · "Marcos Valle during an interview in 2019"
+milton-nascimento: ok via Wikidata Q542847 image (P18) · Milton do Nascimento (1972).tif (Public domain)
+ceu: ok via Wikidata Q468000 image (P18) · 2023-06-24 Baile Reggae da Céu no Festival Sensacional, 26 (Céu).jpg (CC BY-SA 2.0)
+arthur-verocai: Q9631400 has no image on Wikidata, other-language pages or Commons
+kamasi-washington: ok via Wikidata Q16221677 image (P18) · Kamasi Washington (ZMF 2019) IMGP8386.jpg (CC BY-SA 4.0)
+pharoah-sanders: ok via Wikidata Q470617 image (P18) · Pharoah Sanders photo.jpg (CC BY-SA 2.0)
+yussef-dayes: Q96362639 ("British drummer") has no image on Wikidata, other-language pages or Commons
+nubya-garcia: ok via Wikidata Q58191150 image (P18) · Nubya Garcia INNtöne 01.jpg (CC BY-SA 4.0)
+ezra-collective: ok via Wikidata Q78045434 image (P18) · EzraCollectiveRAH071123 (48 of 48) (53318217359).jpg (CC BY 2.0)
+snarky-puppy: ok via Wikidata Q7547407 image (P18) · Snarkypuppy-photo-michalgarcia.jpg (CC BY-SA 3.0)
+butcher-brown: Q112050664 ("jazz quintet from Virginia") has no image on Wikidata, other-language pages or Commons
+mulatu-astatke: ok via Wikidata Q382901 image (P18) · Mulatu Astatke Cosmopolite 2017 (221840).jpg (CC BY-SA 4.0)
+william-onyeabor: Q8016354 ("Nigerian funk musician") has no image on Wikidata, other-language pages or Commons
+j-dilla: Q352218 candidates rejected · Dilla.png: not on Commons; J_Dilla_sig.svg: not a photo
+common: ok via Wikidata Q286022 image (P18) · Common - 2018 (41963868844) (cropped).jpg (CC BY 2.0)
+mndsgn: no Wikidata item named "Mndsgn" with a music description
+dj-okawari: Q3011325 ("Japanese disc jockey") has no image on Wikidata, other-language pages or Commons
+jill-scott: ok via Wikidata Q232592 image (P18) · JillScott.jpg (CC BY-SA 2.0)
+her: ok via Wikidata Q30639849 image (P18) · H.E.R. at Billboard Women In Music, March 2022.jpg (CC BY 3.0)
+jordan-rakei: ok via Wikidata Q55583815 image (P18) · Jordan Rakei ... (live at Lowlands 2018).png (CC BY 3.0)
+moonchild: Q111294540 is a song, not the band · no usable item
+snoh-aalegra: ok via Wikidata Q4970416 image (P18) · Snoh Aalegra April 2016 (cropped portrait).jpg (CC BY-SA 2.0)
+masego: ok via Wikidata Q55622353 image (P18) · Masego.jpg (CC BY-SA 4.0)
+nils-frahm: ok via Wikidata Q1493073 image (P18) · Nils Frahm (Traumzeit Festival 2014) IMGP4651 smial wp.jpg (FAL)
+olafur-arnalds: ok via Wikidata Q292972 image (P18) · Olafur Arnalds.jpg (Public domain)
+hiroshi-yoshimura: Q11413264 ("Japanese musician") has no image on Wikidata, other-language pages or Commons
+midori-takada: Q22341183 ("Japanese composer and percussionist") has no image on Wikidata, other-language pages or Commons
+joep-beving: ok via Wikidata Q29317677 image (P18) · Joep beving-1492719318 (cropped).jpg (CC BY-SA 4.0)
+hania-rani: ok via Wikidata Q65169465 image (P18) · Hania Rani Inntoene 02.jpg (CC BY-SA 4.0)
+grouper: ok via Wikidata Q4951034 image (P18) · Liz Harris Grouper.png (CC BY 2.0)
+ludovico-einaudi: ok via Wikidata Q83182 image (P18) · Ludovico Einaudi in Tehran 12 (cropped)2.jpg (CC BY 4.0)
+satoshi-ashikawa: Q96187424 has no image on Wikidata, other-language pages or Commons
+thievery-corporation: ok via Wikidata Q546930 image (P18) · Thievery Corporation.jpg (CC BY 2.0)
+nightmares-on-wax: ok via Wikidata Q928905 image (P18) · DJ E.A.S.E. (Nightmares on Wax) at Sidarta Lounge.jpg (CC BY 2.0)
+nick-drake: Q211588 candidates rejected · Nick_Drake.png: not on Commons; others are audio or a signature
+iron-and-wine: ok via Wikidata Q361881 image (P18) · Sam Beam - Iron and Wine (52413563571) (cropped2).jpg (CC BY 2.0)
+
+Not searched by this pass (left on thumbnails on purpose, as in the first pass): getz-gilberto (a duo of two people), polo-pan (only an unreadable stage shot exists).

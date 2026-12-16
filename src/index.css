@@ -1,0 +1,352 @@
+@import 'tailwindcss';
+
+/* Theme tokens live on <html data-theme>. Tailwind utilities read them through @theme inline. */
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #12151c;
+  --panel: #1b202b;
+  --panel-2: #222836;
+  --border: #2a3140;
+  --text: #f2ede4;
+  --text-2: #96a0b5;
+  --accent: #e0a458;
+  --accent-ink: #1a1408;
+  --accent-2: #e0a458;
+  --accent-2-ink: #1a1408;
+  /* now-playing mark on the map, compass and grid (ring ≥ 3:1 against the map in both themes) */
+  --np-ring: #e0a458;
+  --np-glow: rgba(224, 164, 88, 0.38);
+  --chip: #232a37;
+  --chip-active: #343c4c;
+  --dock-bg: #12151c;
+  --dock-text: #f2ede4;
+  --dock-text-2: #96a0b5;
+  --focus: #e0a458;
+  --shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-ui: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --node-label-font: var(--font-ui);
+  --route-a: #e0a458;
+  --route-b: #e0a458;
+  --edge: rgba(150, 160, 181, 0.32);
+  --edge-strong: rgba(150, 160, 181, 0.7);
+
+  --c-jazz-bossa: #6fa892;
+  --c-instrumental-groove: #6b8fd6;
+  --c-city-pop: #c97b84;
+  --c-retro-soul: #d4b46a;
+  --c-french-disco: #a58bd0;
+  --c-dreamy-indie: #5fb3b8;
+  --c-mpb: #8cc56b;
+  --c-new-jazz: #c98fd8;
+  --c-afro-groove: #e08a4f;
+  --c-jazz-rap: #a7b6cc;
+  --c-neo-soul: #e07aa8;
+  --c-ambient: #9fc7e6;
+  --c-downtempo: #c9cf6e;
+  --c-folk: #c9a27e;
+  --c-home-base: #e0a458;
+}
+
+[data-theme='light'] {
+  --np-ring: #b35a0c;
+  --np-glow: rgba(232, 146, 58, 0.34);
+  color-scheme: light;
+  --bg: #eef2ee;
+  --panel: #fafbfa;
+  --panel-2: #f2f5f2;
+  --border: #d5ded6;
+  --text: #1a2b23;
+  --text-2: #566b60;
+  --accent: #1e6b52;
+  --accent-ink: #fafbfa;
+  --accent-2: #e8923a;
+  --accent-2-ink: #2b1705; /* was white: 2.4:1 on the orange; dark ink reads 7:1 (WCAG AA) */
+  --chip: #e6ece7;
+  --chip-active: #d7e3da;
+  --dock-bg: #1a2b23;
+  --dock-text: #fafbfa;
+  --dock-text-2: rgba(250, 251, 250, 0.62);
+  --focus: #1e6b52;
+  --shadow: 0 12px 36px rgba(26, 43, 35, 0.1), 0 2px 6px rgba(26, 43, 35, 0.05);
+  --font-display: 'Newsreader', Georgia, serif;
+  --font-ui: 'Outfit', system-ui, sans-serif;
+  --font-mono: 'DM Mono', ui-monospace, monospace;
+  --node-label-font: var(--font-display);
+  --route-a: #e8923a;
+  --route-b: #1e6b52;
+  --edge: rgba(86, 107, 96, 0.22);
+  --edge-strong: rgba(86, 107, 96, 0.6);
+
+  --c-jazz-bossa: rgba(126, 200, 170, 0.25);
+  --c-instrumental-groove: rgba(140, 175, 225, 0.24);
+  --c-city-pop: rgba(175, 165, 210, 0.24);
+  --c-retro-soul: rgba(240, 195, 140, 0.28);
+  --c-french-disco: rgba(230, 160, 170, 0.24);
+  --c-dreamy-indie: rgba(110, 175, 190, 0.25);
+  --c-mpb: rgba(160, 205, 120, 0.26);
+  --c-new-jazz: rgba(205, 160, 215, 0.24);
+  --c-afro-groove: rgba(235, 160, 110, 0.26);
+  --c-jazz-rap: rgba(170, 180, 200, 0.28);
+  --c-neo-soul: rgba(230, 150, 190, 0.24);
+  --c-ambient: rgba(160, 200, 230, 0.26);
+  --c-downtempo: rgba(200, 205, 120, 0.26);
+  --c-folk: rgba(210, 180, 140, 0.28);
+  --c-home-base: rgba(232, 146, 58, 0.25);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-panel-2: var(--panel-2);
+  --color-line: var(--border);
+  --color-ink: var(--text);
+  --color-ink-2: var(--text-2);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-accent-2: var(--accent-2);
+  --color-accent-2-ink: var(--accent-2-ink);
+  --color-chip: var(--chip);
+  --color-chip-active: var(--chip-active);
+  --font-display: var(--font-display);
+  --font-ui: var(--font-ui);
+  --font-mono: var(--font-mono);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+/* Touch screens: every control in the phone sheet and the top bar is at least 44px to hit */
+@media (pointer: coarse) {
+  [data-phone-sheet] button,
+  [data-phone-sheet] a,
+  header[aria-label="Music Atlas toolbar"] button {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+/* Phones with a notch or rounded corners: keep the app inside the safe area (the phone sheet pads its own tab bar). */
+@supports (padding: env(safe-area-inset-top)) {
+  #root {
+    box-sizing: border-box;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left);
+  }
+  #root > div {
+    position: relative;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-ui);
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 999px;
+}
+.focus-square:focus-visible {
+  border-radius: 10px;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* ───── React Flow surface ───── */
+.react-flow {
+  --xy-background-color: transparent;
+  --xy-edge-stroke: var(--edge);
+}
+.react-flow__attribution {
+  background: transparent !important;
+  /* quiet but still readable (WCAG AA): full opacity text-2 instead of a faded link */
+  font-size: 11px;
+}
+.react-flow__attribution a {
+  color: var(--text-2) !important;
+}
+.react-flow__node {
+  cursor: pointer;
+}
+.react-flow__handle {
+  opacity: 0;
+  pointer-events: none;
+  width: 1px;
+  height: 1px;
+  min-width: 0;
+  min-height: 0;
+  border: 0;
+}
+.react-flow__node:focus-visible {
+  outline: none;
+}
+.react-flow__node:focus-visible .node-focus {
+  outline: 2px solid var(--focus);
+  outline-offset: 4px;
+}
+
+/* nodes dim when not spotlighted */
+.atlas-dim {
+  opacity: 0.22;
+  filter: saturate(0.5);
+}
+.atlas-node,
+.atlas-edge path,
+.atlas-pill {
+  transition: opacity 0.25s ease, filter 0.25s ease;
+}
+
+/* playing pulse */
+@keyframes atlas-pulse {
+  0% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent-2) 55%, transparent);
+  }
+  70% {
+    box-shadow: 0 0 0 14px color-mix(in srgb, var(--accent-2) 0%, transparent);
+  }
+  100% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent-2) 0%, transparent);
+  }
+}
+.atlas-pulse {
+  animation: atlas-pulse 2.4s ease-out infinite;
+}
+
+/* now-playing pulse: a ring that grows and fades; transform + opacity only, so it stays on the compositor */
+@keyframes np-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  80%,
+  100% {
+    transform: scale(1.55);
+    opacity: 0;
+  }
+}
+.np-pulse {
+  animation: np-pulse 2.2s ease-out infinite;
+  will-change: transform, opacity;
+}
+
+/* route path draw (dark: solid stroke reveal) */
+@keyframes atlas-draw {
+  from {
+    stroke-dashoffset: var(--len);
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.route-draw {
+  stroke-dasharray: var(--len);
+  animation: atlas-draw 0.9s ease-out both;
+}
+/* route path reveal (light: dashed stroke, so we fade + flow instead) */
+@keyframes atlas-flow {
+  to {
+    stroke-dashoffset: -28;
+  }
+}
+@keyframes atlas-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.route-dash {
+  stroke-dasharray: 5 9;
+  animation: atlas-fade 0.6s ease-out both, atlas-flow 1.6s linear infinite;
+}
+.route-badge {
+  animation: atlas-fade 0.4s ease-out both;
+}
+
+@keyframes atlas-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.vinyl-spin {
+  animation: atlas-spin 4s linear infinite;
+}
+.vinyl-paused {
+  animation-play-state: paused;
+}
+
+@keyframes atlas-rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.rise {
+  animation: atlas-rise 0.28s ease-out both;
+}
+
+input[type='range'] {
+  accent-color: var(--accent);
+}
+
+.scroll-quiet {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* follow the system setting everywhere: no slides, fades or spins */
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .np-pulse {
+    display: none;
+  }
+  .atlas-pulse,
+  .route-draw,
+  .route-dash,
+  .vinyl-spin,
+  .rise,
+  .route-badge {
+    animation: none !important;
+  }
+  .route-draw {
+    stroke-dasharray: none;
+  }
+}
+
+/* Cluster backdrops live in React Flow's viewport portal; push them beneath edges and nodes. */
+.react-flow__viewport-portal {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: -1;
+  pointer-events: none;
+}
